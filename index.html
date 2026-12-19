@@ -1,89 +1,911 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abel Chiaha | I Build Websites For Businesses in Abuja</title>
+<meta name="theme-color" content="#080808">
+<meta name="description" content="Abel Chiaha - CodeFuxion. Professional website designer and developer in Abuja, Nigeria. Premium websites for restaurants, hotels, shops and businesses. See your demo before you pay.">
+<title>Abel Chiaha | CodeFuxion — Websites That Grow Businesses</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0f0f0f;color:#fff}
-header{padding:60px 20px;text-align:center;background:#111}
-header h1{font-size:38px}
-header p{margin:15px 0;color:#ccc}
-.btn{display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}
-.btn2{background:#ff6b00}
-section{padding:40px 20px;max-width:1000px;margin:auto}
-h2{margin-bottom:20px;font-size:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.card{background:#1c1c1c;padding:20px;border-radius:15px}
-.card h3{margin-bottom:10px}
-.card p{color:#ccc;margin-bottom:15px;line-height:1.5}
-.card a{color:#25D366;font-weight:bold;text-decoration:none}
-.price{background:#1c1c1c;padding:20px;border-radius:15px;text-align:center}
-footer{text-align:center;padding:30px;color:#888}
+:root{
+ --bg:#080808;
+ --surface:#111111;
+ --surface2:#171717;
+ --orange:#ff6b00;
+ --orange2:#ff8a36;
+ --white:#ffffff;
+ --muted:#999999;
+ --line:rgba(255,255,255,.09);
+ --green:#25d366;
+ --gold:#d8ad69;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+ background:var(--bg);
+ color:var(--white);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1160px,91%);margin:auto}
+.orange{color:var(--orange)}
+.muted{color:var(--muted)}
+.eyebrow{
+ display:inline-flex;align-items:center;gap:9px;
+ color:var(--orange);font-size:11px;font-weight:800;
+ letter-spacing:2.3px;text-transform:uppercase;
+}
+.eyebrow:before{
+ content:"";width:23px;height:2px;background:var(--orange);
+}
+.section{padding:105px 0}
+.section-heading{margin-bottom:43px}
+.section-heading h2{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:clamp(31px,4vw,48px);
+ letter-spacing:-2px;margin-top:13px;
+}
+.section-heading p{
+ color:var(--muted);max-width:550px;
+ line-height:1.8;margin-top:12px;font-size:14px;
+}
+
+/* NAVIGATION */
+nav{
+ height:82px;position:fixed;top:0;left:0;width:100%;
+ z-index:1000;display:flex;align-items:center;
+ border-bottom:1px solid transparent;
+ transition:.3s;
+}
+nav.scrolled{
+ background:rgba(8,8,8,.94);
+ backdrop-filter:blur(18px);
+ border-color:var(--line);
+}
+.nav-inner{
+ width:min(1160px,91%);margin:auto;
+ display:flex;align-items:center;justify-content:space-between;
+}
+.logo{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:25px;font-weight:800;letter-spacing:-1.5px;
+}
+.logo span{color:var(--orange)}
+.logo small{
+ display:block;font-family:'DM Sans',sans-serif;
+ color:#888;font-size:8px;letter-spacing:4px;
+ text-transform:uppercase;margin-top:-3px;
+}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{
+ color:#bbb;font-size:12px;font-weight:600;transition:.3s;
+}
+.nav-links a:hover{color:var(--orange)}
+.nav-cta{
+ background:var(--orange);color:#fff!important;
+ padding:12px 20px;border-radius:5px;
+}
+.nav-cta:hover{background:#e65f00!important}
+.menu-btn{
+ display:none;background:none;border:0;color:white;
+ font-size:27px;cursor:pointer;
+}
+
+/* BUTTONS */
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;
+ gap:10px;padding:15px 23px;border-radius:5px;
+ background:var(--orange);color:#fff;font-size:13px;
+ font-weight:800;border:1px solid var(--orange);
+ transition:.3s;cursor:pointer;
+}
+.btn:hover{
+ background:var(--orange2);transform:translateY(-3px);
+ box-shadow:0 10px 30px rgba(255,107,0,.2);
+}
+.btn-outline{
+ background:transparent;border-color:rgba(255,255,255,.22);
+}
+.btn-outline:hover{background:#fff;color:#111;border-color:#fff}
+.btn-green{background:var(--green);border-color:var(--green)}
+.btn-green:hover{background:#1fbb59}
+
+/* HERO */
+.hero{
+ min-height:780px;display:flex;align-items:center;
+ position:relative;overflow:hidden;padding:145px 0 85px;
+ background:
+ radial-gradient(ellipse at 80% 40%,rgba(255,107,0,.12),transparent 38%),
+ radial-gradient(ellipse at 5% 90%,rgba(255,107,0,.07),transparent 35%),
+ #080808;
+}
+.hero:after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ opacity:.12;
+ background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+ background-size:65px 65px;
+ mask-image:linear-gradient(to bottom,black,transparent);
+}
+.hero-content{
+ position:relative;z-index:2;max-width:790px;
+}
+.availability{
+ display:inline-flex;align-items:center;gap:9px;
+ border:1px solid var(--line);padding:9px 14px;
+ border-radius:30px;color:#bbb;font-size:11px;
+ margin-bottom:30px;background:rgba(255,255,255,.025);
+}
+.dot{
+ width:7px;height:7px;border-radius:50%;
+ background:#31d887;box-shadow:0 0 12px #31d887;
+}
+.hero h1{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:clamp(48px,7.5vw,91px);
+ line-height:1.04;letter-spacing:-5px;
+ font-weight:700;
+}
+.hero h1 .highlight{
+ color:var(--orange);
+}
+.hero-description{
+ max-width:570px;color:#aaa;font-size:15px;
+ line-height:1.9;margin:25px 0 30px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{
+ display:flex;align-items:center;gap:12px;
+ margin-top:34px;color:#777;font-size:11px;
+}
+.hero-note span{color:#eee}
+.hero-decoration{
+ position:absolute;right:-70px;top:190px;
+ width:430px;height:430px;
+ border:1px solid rgba(255,107,0,.12);
+ border-radius:50%;
+ box-shadow:0 0 0 60px rgba(255,107,0,.025),
+ 0 0 0 120px rgba(255,107,0,.015);
+}
+
+/* TRUST BAR */
+.trust-bar{
+ border-top:1px solid var(--line);
+ border-bottom:1px solid var(--line);
+ padding:25px 0;background:#0d0d0d;
+}
+.trust-inner{
+ display:flex;justify-content:space-between;
+ gap:20px;flex-wrap:wrap;
+}
+.trust-item{font-size:12px;color:#aaa}
+.trust-item strong{color:#fff;margin-right:6px}
+
+/* ABOUT */
+.about-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:75px;align-items:center;
+}
+.about-visual{
+ min-height:380px;background:
+ radial-gradient(circle at 50% 50%,rgba(255,107,0,.19),transparent 60%),
+ #141414;
+ border:1px solid var(--line);
+ border-radius:12px;display:flex;
+ justify-content:center;align-items:center;
+ position:relative;overflow:hidden;
+}
+.about-visual:before{
+ content:"";position:absolute;width:260px;height:260px;
+ border:1px solid rgba(255,107,0,.28);border-radius:50%;
+}
+.about-logo{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:75px;font-weight:800;letter-spacing:-7px;
+}
+.about-logo span{color:var(--orange)}
+.about-tag{
+ position:absolute;bottom:24px;left:24px;
+ font-size:10px;letter-spacing:3px;color:#999;
+}
+.about-copy h2{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:clamp(32px,4vw,47px);
+ letter-spacing:-2px;margin:15px 0;
+}
+.about-copy p{
+ color:#999;line-height:1.9;font-size:14px;margin-bottom:17px;
+}
+.about-points{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:13px;margin:25px 0;
+}
+.about-point{
+ background:#141414;border:1px solid var(--line);
+ padding:14px;border-radius:6px;font-size:12px;
+}
+.about-point span{color:var(--orange);margin-right:7px}
+
+/* PROJECTS */
+.projects{background:#0c0c0c}
+.project-grid{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:22px;
+}
+.project-card{
+ background:#141414;border:1px solid var(--line);
+ border-radius:10px;overflow:hidden;transition:.35s;
+}
+.project-card:hover{
+ transform:translateY(-7px);
+ border-color:rgba(255,107,0,.5);
+}
+.project-preview{
+ height:230px;position:relative;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ background:linear-gradient(135deg,#181818,#292019);
+}
+.project-preview img{
+ width:100%;height:100%;object-fit:cover;
+ transition:.5s;
+}
+.project-card:hover .project-preview img{transform:scale(1.05)}
+.preview-label{
+ position:absolute;top:16px;left:16px;
+ background:rgba(0,0,0,.75);padding:8px 12px;
+ font-size:9px;letter-spacing:1px;border-radius:3px;
+}
+.preview-symbol{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:42px;font-weight:800;color:var(--orange);
+}
+.project-info{padding:23px}
+.project-category{
+ color:var(--orange);font-size:9px;
+ font-weight:800;letter-spacing:2px;text-transform:uppercase;
+}
+.project-info h3{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:22px;margin:10px 0;
+}
+.project-info p{
+ color:#999;font-size:12px;line-height:1.8;
+ min-height:44px;
+}
+.project-bottom{
+ display:flex;justify-content:space-between;
+ align-items:center;margin-top:21px;padding-top:17px;
+ border-top:1px solid var(--line);
+}
+.project-bottom a{
+ color:#fff;font-size:11px;font-weight:800;
+}
+.project-bottom a:hover{color:var(--orange)}
+.project-bottom span{color:#777;font-size:10px}
+
+/* SERVICES */
+.services-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
+}
+.service-card{
+ background:#121212;border:1px solid var(--line);
+ padding:28px 24px;border-radius:8px;transition:.3s;
+}
+.service-card:hover{
+ border-color:var(--orange);transform:translateY(-5px);
+ background:#17130f;
+}
+.service-icon{
+ width:43px;height:43px;display:grid;place-items:center;
+ background:rgba(255,107,0,.12);
+ color:var(--orange);border-radius:7px;
+ font-size:20px;margin-bottom:23px;
+}
+.service-card h3{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:17px;margin-bottom:10px;
+}
+.service-card p{
+ color:#999;font-size:12px;line-height:1.8;
+}
+
+/* PROCESS */
+.process{background:#0c0c0c}
+.process-grid{
+ display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+}
+.process-card{
+ padding:25px;border:1px solid var(--line);
+ border-radius:8px;background:#121212;
+}
+.process-number{
+ font-family:'Space Grotesk',sans-serif;
+ color:var(--orange);font-size:35px;font-weight:800;
+}
+.process-card h3{font-size:15px;margin:16px 0 9px}
+.process-card p{font-size:11px;color:#999;line-height:1.8}
+
+/* PRICING */
+.pricing-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+}
+.price-card{
+ background:#121212;border:1px solid var(--line);
+ padding:30px 25px;border-radius:9px;position:relative;
+}
+.price-card.featured{
+ border-color:var(--orange);
+ background:linear-gradient(145deg,#21150d,#121212 65%);
+}
+.popular{
+ position:absolute;right:15px;top:15px;
+ color:var(--orange);font-size:9px;font-weight:800;
+ letter-spacing:1px;
+}
+.price-card h3{font-size:17px;margin-bottom:10px}
+.price-card .price{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:37px;font-weight:800;margin:20px 0 5px;
+}
+.price-card .price small{font-size:13px;color:#888}
+.price-card>p{color:#999;font-size:11px;line-height:1.7}
+.price-list{
+ list-style:none;margin:25px 0;
+ border-top:1px solid var(--line);padding-top:20px;
+}
+.price-list li{
+ color:#bbb;font-size:11px;margin:14px 0;
+}
+.price-list li:before{
+ content:"✓";color:var(--orange);
+ margin-right:10px;font-weight:bold;
+}
+.price-card .btn{width:100%;font-size:11px}
+
+/* CTA */
+.cta{
+ padding:85px 0;
+ background:
+ radial-gradient(ellipse at 50% 100%,rgba(255,107,0,.2),transparent 65%),
+ #15100d;
+ border-top:1px solid rgba(255,107,0,.16);
+ border-bottom:1px solid rgba(255,107,0,.16);
+ text-align:center;
+}
+.cta h2{
+ font-family:'Space Grotesk',sans-serif;
+ font-size:clamp(35px,5vw,58px);
+ letter-spacing:-2px;margin:15px 0;
+}
+.cta p{color:#aaa;font-size:13px;line-height:1.8;margin-bottom:27px}
+.cta-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+
+/* FOOTER */
+footer{padding:60px 0 25px;background:#080808}
+.footer-top{
+ display:flex;justify-content:space-between;
+ gap:35px;flex-wrap:wrap;padding-bottom:35px;
+ border-bottom:1px solid var(--line);
+}
+.footer-brand p{
+ color:#888;font-size:12px;line-height:1.8;
+ max-width:280px;margin-top:15px;
+}
+.footer-column h4{
+ font-size:12px;margin-bottom:17px;
+}
+.footer-column a{
+ display:block;color:#888;font-size:11px;
+ margin:12px 0;transition:.3s;
+}
+.footer-column a:hover{color:var(--orange)}
+.footer-bottom{
+ display:flex;justify-content:space-between;
+ gap:15px;flex-wrap:wrap;padding-top:25px;
+ color:#666;font-size:10px;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp-float{
+ position:fixed;right:23px;bottom:23px;z-index:900;
+ width:57px;height:57px;border-radius:50%;
+ display:grid;place-items:center;
+ background:var(--green);color:#fff;
+ box-shadow:0 5px 25px rgba(37,211,102,.28);
+ transition:.3s;
+}
+.whatsapp-float:hover{transform:scale(1.1)}
+.whatsapp-float svg{width:27px;height:27px;fill:currentColor}
+
+/* REVEAL ANIMATION */
+.reveal{
+ opacity:0;transform:translateY(25px);
+ transition:opacity .7s ease,transform .7s ease;
+}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+ .nav-links{
+ display:none;position:absolute;top:81px;left:0;width:100%;
+ padding:25px 5%;background:#0e0e0e;
+ border-bottom:1px solid var(--line);
+ flex-direction:column;align-items:stretch;gap:20px;
+ }
+ .nav-links.open{display:flex}
+ .nav-links a{font-size:14px}
+ .nav-cta{text-align:center}
+ .menu-btn{display:block}
+ .hero{min-height:700px}
+ .hero-decoration{right:-260px}
+ .about-grid{grid-template-columns:1fr;gap:35px}
+ .services-grid{grid-template-columns:repeat(2,1fr)}
+ .process-grid{grid-template-columns:repeat(2,1fr)}
+ .pricing-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .section{padding:75px 0}
+ nav{height:72px}
+ .nav-links{top:71px}
+ .logo{font-size:23px}
+ .hero{min-height:690px;padding-top:120px}
+ .hero h1{font-size:52px;letter-spacing:-3px}
+ .hero-description{font-size:13px}
+ .hero-actions .btn{flex:1;padding:14px 12px;font-size:11px}
+ .trust-inner{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+ .project-grid{grid-template-columns:1fr}
+ .project-preview{height:210px}
+ .services-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .service-card{padding:19px 14px}
+ .service-card h3{font-size:14px}
+ .service-card p{font-size:10px}
+ .process-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .process-card{padding:18px}
+ .pricing-grid{grid-template-columns:1fr}
+ .about-visual{min-height:270px}
+ .about-logo{font-size:65px}
+ .about-points{gap:8px}
+ .about-point{font-size:10px;padding:11px}
+ .footer-top{display:grid;grid-template-columns:1fr 1fr}
+ .footer-brand{grid-column:1/-1}
+ .footer-bottom{font-size:9px}
+ .cta{padding:70px 0}
+ .whatsapp-float{width:52px;height:52px;right:16px;bottom:16px}
+}
+@media(max-width:370px){
+ .hero h1{font-size:44px}
+ .services-grid{grid-template-columns:1fr}
+}
 </style>
 </head>
+
 <body>
-<header>
-<h1>Abel Chiaha | Codefuxion</h1>
-<p>I build fast websites for restaurants, suya spots, shops, hotels and businesses in Abuja. You see demo first before you pay.</p>
-<a class="btn" href="https://wa.me/2348000000000?text=Hello%20Abel%2C%20I%20want%20a%20website%20for%20my%20business">Chat Me On WhatsApp</a>
-<a class="btn btn2" href="#work">See My Work</a>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+ <div class="nav-inner">
+  <a href="#" class="logo">CODE<span>FUXION</span><small>Digital Experiences</small></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <div class="nav-links" id="navLinks">
+   <a href="#about">About</a>
+   <a href="#work">My Work</a>
+   <a href="#services">Services</a>
+   <a href="#pricing">Pricing</a>
+   <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+  </div>
+ </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+ <div class="container">
+  <div class="hero-content reveal">
+   <div class="availability"><span class="dot"></span> AVAILABLE FOR NEW PROJECTS</div>
+   <div class="eyebrow">Abel Chiaha · Web Developer · Abuja, Nigeria</div>
+   <h1>I Build Websites<br>That Make Your<br><span class="highlight">Business Stand Out.</span></h1>
+   <p class="hero-description">
+    Your business deserves more than just a website.
+    I design and build beautiful, fast, mobile-friendly websites
+    that help restaurants, hotels, shops and businesses attract
+    customers and generate more sales.
+   </p>
+   <div class="hero-actions">
+    <a class="btn" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20a%20website%20for%20my%20business.">Start Your Project ↗</a>
+    <a class="btn btn-outline" href="#work">Explore My Work ↓</a>
+   </div>
+   <div class="hero-note">
+    <span>✦</span> You see your website demo before you pay.
+   </div>
+  </div>
+ </div>
+ <div class="hero-decoration"></div>
 </header>
 
-<section id="work">
-<h2>My Work</h2>
-<div class="grid">
-<div class="card">
-<h3>CJ Grand Group</h3>
-<p>Company website with team, services and car showcase. Live and hosted on GitHub Pages.</p>
-<a href="https://codefuxion.github.io/cjgrand-group/" target="_blank">View Live Site →</a>
+<!-- TRUST BAR -->
+<div class="trust-bar">
+ <div class="container trust-inner">
+  <div class="trust-item"><strong>01.</strong> Modern Design</div>
+  <div class="trust-item"><strong>02.</strong> Mobile First</div>
+  <div class="trust-item"><strong>03.</strong> Fast Performance</div>
+  <div class="trust-item"><strong>04.</strong> Business Focused</div>
+ </div>
 </div>
-<div class="card">
-<h3>The Golden Pot Abuja</h3>
-<p>Restaurant website. Full menu, 12 dishes, working cart, checkout straight to WhatsApp. Demo built for Abuja restaurant.</p>
-<a href="#" onclick="alert('Paste your Golden Pot link here')">View Demo →</a>
-</div>
-<div class="card">
-<h3>Yahuza Suya Spot - Demo</h3>
-<p>Suya spot ordering website. Customers see menu, add to cart, order on WhatsApp with service charge included. Demo preview.</p>
-<a href="#" onclick="alert('Paste your Yahuza link here')">View Demo →</a>
-</div>
-<div class="card">
-<h3>Marketplace - Website Scripts</h3>
-<p>Marketplace for selling ready made website scripts with installation service.</p>
-<a href="#" onclick="alert('Paste your marketplace link here')">View Marketplace →</a>
-</div>
-</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+ <div class="container about-grid">
+  <div class="about-visual reveal">
+   <div class="about-logo">CF<span>.</span></div>
+   <div class="about-tag">DESIGN · DEVELOPMENT · INNOVATION</div>
+  </div>
+  <div class="about-copy reveal">
+   <div class="eyebrow">A little about me</div>
+   <h2>Technology Meets <span class="orange">Business Growth.</span></h2>
+   <p>
+    I'm Abel Chiaha, a full-stack web developer and the mind
+    behind CodeFuxion. I help businesses establish a powerful
+    online presence through professional website design and
+    development.
+   </p>
+   <p>
+    Whether you're running a restaurant, managing a hotel,
+    selling products or building a brand, I'll create a website
+    that communicates your value and makes it easier for
+    customers to do business with you.
+   </p>
+   <div class="about-points">
+    <div class="about-point"><span>✦</span> Custom-built websites</div>
+    <div class="about-point"><span>✦</span> Mobile responsive</div>
+    <div class="about-point"><span>✦</span> WhatsApp integration</div>
+    <div class="about-point"><span>✦</span> Business-focused design</div>
+   </div>
+   <a class="btn" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20let's%20discuss%20a%20website.">Work With Me ↗</a>
+  </div>
+ </div>
 </section>
 
-<section>
-<h2>What I Can Build For You</h2>
-<div class="grid">
-<div class="card"><h3>Restaurant / Food Website</h3><p>Menu, cart, WhatsApp order, delivery info.</p></div>
-<div class="card"><h3>Business / Company Website</h3><p>About, services, team, contact, Google Map.</p></div>
-<div class="card"><h3>Shop / Boutique Website</h3><p>Products, prices, cart, WhatsApp checkout.</p></div>
-<div class="card"><h3>Hotel / Real Estate Website</h3><p>Rooms or properties, gallery, booking on WhatsApp.</p></div>
-<div class="card"><h3>School / Church Website</h3><p>Programs, admission, service times, contact.</p></div>
-<div class="card"><h3>Portfolio Website</h3><p>Show your work and get clients like this page.</p></div>
-</div>
+<!-- PORTFOLIO -->
+<section class="section projects" id="work">
+ <div class="container">
+  <div class="section-heading reveal">
+   <div class="eyebrow">Selected Projects</div>
+   <h2>Some Things I've <span class="orange">Built.</span></h2>
+   <p>Real website concepts and digital experiences designed
+   to help businesses present their products and services professionally.</p>
+  </div>
+
+  <div class="project-grid">
+
+   <article class="project-card reveal">
+    <div class="project-preview">
+     <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=85" alt="CJ Grand Group business website" loading="lazy">
+     <span class="preview-label">BUSINESS WEBSITE</span>
+    </div>
+    <div class="project-info">
+     <div class="project-category">Corporate · Business</div>
+     <h3>CJ Grand Group</h3>
+     <p>A professional corporate website showcasing company services, business identity and automotive offerings.</p>
+     <div class="project-bottom">
+      <a href="https://codefuxion.github.io/cjgrand-group/" target="_blank" rel="noopener">View Live Website ↗</a>
+      <span>01 / 04</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="project-card reveal">
+    <div class="project-preview">
+     <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=85" alt="Golden Pot restaurant website" loading="lazy">
+     <span class="preview-label">RESTAURANT WEBSITE</span>
+    </div>
+    <div class="project-info">
+     <div class="project-category">Food · Ordering</div>
+     <h3>The Golden Pot Abuja</h3>
+     <p>A restaurant ordering experience featuring a digital menu, food catalogue, shopping cart and WhatsApp checkout.</p>
+     <div class="project-bottom">
+      <a href="https://codefuxion.github.io/golden-pot-abuja/" target="_blank" rel="noopener">View Live Website ↗</a>
+      <span>02 / 04</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="project-card reveal">
+    <div class="project-preview">
+     <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=85" alt="Yahuza Suya Spot website" loading="lazy">
+     <span class="preview-label">FOOD ORDERING</span>
+    </div>
+    <div class="project-info">
+     <div class="project-category">Suya · Food Business</div>
+     <h3>Yahuza Suya Spot</h3>
+     <p>A mobile-first food ordering website with product selection, cart calculations, service charge and WhatsApp ordering.</p>
+     <div class="project-bottom">
+      <a href="https://codefuxion.github.io/yahuza-suya/" target="_blank" rel="noopener">View Live Website ↗</a>
+      <span>03 / 04</span>
+     </div>
+    </div>
+   </article>
+
+   <article class="project-card reveal">
+    <div class="project-preview">
+     <div class="preview-symbol">CF / MARKET</div>
+     <span class="preview-label">DIGITAL PRODUCTS</span>
+    </div>
+    <div class="project-info">
+     <div class="project-category">Marketplace · Software</div>
+     <h3>Website Scripts Marketplace</h3>
+     <p>A digital product marketplace concept for ready-made website scripts, software previews and installation services.</p>
+     <div class="project-bottom">
+      <a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20know%20about%20your%20website%20scripts." target="_blank">Enquire About Project ↗</a>
+      <span>04 / 04</span>
+     </div>
+    </div>
+   </article>
+
+  </div>
+ </div>
 </section>
 
-<section>
-<h2>Pricing</h2>
-<div class="grid">
-<div class="price"><h3>Basic</h3><p style="font-size:28px;margin:10px 0">₦50k</p><p>1 page website, WhatsApp button, mobile friendly</p></div>
-<div class="price"><h3>Standard</h3><p style="font-size:28px;margin:10px 0">₦100k</p><p>5 pages, menu / shop, cart, WhatsApp order, Google Map</p></div>
-<div class="price"><h3>Premium</h3><p style="font-size:28px;margin:10px 0">₦180k</p><p>Standard + SEO + 1 month marketing support</p></div>
-</div>
+<!-- SERVICES -->
+<section class="section" id="services">
+ <div class="container">
+  <div class="section-heading reveal">
+   <div class="eyebrow">What I Do</div>
+   <h2>Solutions Built Around <span class="orange">Your Business.</span></h2>
+   <p>From simple business websites to complete online ordering
+   and booking experiences, I bring your ideas to life.</p>
+  </div>
+
+  <div class="services-grid">
+   <div class="service-card reveal">
+    <div class="service-icon">🍽</div>
+    <h3>Restaurant Websites</h3>
+    <p>Digital menus, food catalogues, shopping carts, WhatsApp orders and delivery information.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">🏢</div>
+    <h3>Corporate Websites</h3>
+    <p>Premium company websites with services, about pages, portfolios, contact forms and business profiles.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">🛍</div>
+    <h3>E-commerce & Shops</h3>
+    <p>Product catalogues, shopping carts, checkout systems, payment integration and order management.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">🏨</div>
+    <h3>Hotel & Resort Websites</h3>
+    <p>Room galleries, booking systems, availability, reservation management and payment integration.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">🏡</div>
+    <h3>Real Estate Websites</h3>
+    <p>Property listings, image galleries, enquiries, property details and lead generation.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">💻</div>
+    <h3>Custom Web Applications</h3>
+    <p>Dashboards, management systems, user portals, APIs and tailored business software.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">🎓</div>
+    <h3>School Websites</h3>
+    <p>School profiles, admission information, academic programmes and student portals.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">📈</div>
+    <h3>SEO & Optimization</h3>
+    <p>Search engine optimization, website speed improvements and technical website enhancements.</p>
+   </div>
+   <div class="service-card reveal">
+    <div class="service-icon">🎨</div>
+    <h3>Personal Portfolios</h3>
+    <p>Beautiful personal websites that showcase your expertise, achievements and professional identity.</p>
+   </div>
+  </div>
+ </div>
 </section>
 
-<section style="text-align:center">
-<h2>Want This For Your Business?</h2>
-<p style="margin-bottom:20px">I build your demo first. You see am before you pay.</p>
-<a class="btn" href="https://wa.me/2348000000000?text=Hello%20Abel%2C%20I%20want%20a%20free%20demo%20for%20my%20business">Get Free Demo</a>
+<!-- PROCESS -->
+<section class="section process">
+ <div class="container">
+  <div class="section-heading reveal">
+   <div class="eyebrow">How It Works</div>
+   <h2>Simple. Transparent. <span class="orange">Effective.</span></h2>
+   <p>Getting a professional website for your business
+   shouldn't be complicated.</p>
+  </div>
+  <div class="process-grid">
+   <div class="process-card reveal">
+    <div class="process-number">01</div>
+    <h3>Tell Me Your Idea</h3>
+    <p>We discuss your business, requirements, preferred design and website goals.</p>
+   </div>
+   <div class="process-card reveal">
+    <div class="process-number">02</div>
+    <h3>I Build Your Demo</h3>
+    <p>I develop an initial website concept tailored to your business.</p>
+   </div>
+   <div class="process-card reveal">
+    <div class="process-number">03</div>
+    <h3>You Review & Approve</h3>
+    <p>You preview the website, provide feedback and approve the direction before proceeding.</p>
+   </div>
+   <div class="process-card reveal">
+    <div class="process-number">04</div>
+    <h3>Launch Your Website</h3>
+    <p>We finalize your project, arrange hosting and domain, and launch your website.</p>
+   </div>
+  </div>
+ </div>
 </section>
 
-<footer>© 2026 Abel Chiaha | Codefuxion | Abuja, Nigeria</footer>
+<!-- PRICING -->
+<section class="section" id="pricing">
+ <div class="container">
+  <div class="section-heading reveal">
+   <div class="eyebrow">Straightforward Pricing</div>
+   <h2>Invest In Your <span class="orange">Online Presence.</span></h2>
+   <p>Choose a starting package. Final pricing depends on
+   your features, content and project requirements.</p>
+  </div>
+
+  <div class="pricing-grid">
+   <div class="price-card reveal">
+    <h3>Basic</h3>
+    <p>Perfect for individuals and small businesses getting started.</p>
+    <div class="price">₦50,000</div>
+    <p>Starting price</p>
+    <ul class="price-list">
+     <li>Single-page website</li>
+     <li>Mobile responsive design</li>
+     <li>WhatsApp contact button</li>
+     <li>Business information</li>
+     <li>Basic SEO setup</li>
+    </ul>
+    <a class="btn btn-outline" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20am%20interested%20in%20your%20Basic%20website%20package.">Choose Basic ↗</a>
+   </div>
+
+   <div class="price-card featured reveal">
+    <span class="popular">MOST POPULAR</span>
+    <h3>Standard</h3>
+    <p>For growing businesses ready to attract more customers.</p>
+    <div class="price">₦100,000</div>
+    <p>Starting price</p>
+    <ul class="price-list">
+     <li>Up to 5 pages</li>
+     <li>Premium custom design</li>
+     <li>Product or menu catalogue</li>
+     <li>Shopping cart where applicable</li>
+     <li>WhatsApp ordering</li>
+     <li>Google Maps integration</li>
+     <li>Basic SEO setup</li>
+    </ul>
+    <a class="btn" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20am%20interested%20in%20your%20Standard%20website%20package.">Choose Standard ↗</a>
+   </div>
+
+   <div class="price-card reveal">
+    <h3>Premium</h3>
+    <p>For businesses that need more functionality and customization.</p>
+    <div class="price">₦180,000</div>
+    <p>Starting price</p>
+    <ul class="price-list">
+     <li>Custom multi-page website</li>
+     <li>Advanced UI/UX design</li>
+     <li>Advanced functionality</li>
+     <li>SEO optimization</li>
+     <li>Payment integration where applicable</li>
+     <li>One month marketing support</li>
+     <li>Priority project support</li>
+    </ul>
+    <a class="btn btn-outline" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20am%20interested%20in%20your%20Premium%20website%20package.">Choose Premium ↗</a>
+   </div>
+  </div>
+  <p style="text-align:center;color:#777;font-size:10px;margin-top:25px;line-height:1.8">
+   Domain, hosting, premium integrations and additional features may be quoted separately.
+  </p>
+ </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+ <div class="container reveal">
+  <div class="eyebrow">Let's Build Something Great</div>
+  <h2>Your Business Deserves<br><span class="orange">A Better Website.</span></h2>
+  <p>Tell me what you do. I'll show you what your business<br>
+  could look like with a professional website.</p>
+  <div class="cta-actions">
+   <a class="btn btn-green" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20a%20free%20website%20demo%20for%20my%20business.">Get Your Free Demo ↗</a>
+   <a class="btn btn-outline" href="mailto:strydotechnologi@gmail.com">Send an Email ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+  <div class="footer-top">
+   <div class="footer-brand">
+    <a href="#" class="logo">CODE<span>FUXION</span><small>Digital Experiences</small></a>
+    <p>Creating modern digital experiences and powerful websites that help businesses grow, connect and stand out.</p>
+   </div>
+   <div class="footer-column">
+    <h4>Explore</h4>
+    <a href="#about">About Me</a>
+    <a href="#work">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+   </div>
+   <div class="footer-column">
+    <h4>Get In Touch</h4>
+    <a href="https://wa.me/2347049365202">WhatsApp</a>
+    <a href="mailto:strydotechnologi@gmail.com">Email</a>
+    <a href="#contact">Start a Project</a>
+   </div>
+   <div class="footer-column">
+    <h4>Location</h4>
+    <a href="#contact">Abuja, Nigeria</a>
+    <a href="#contact">Available for Remote Projects</a>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <span>© <span id="year"></span> Abel Chiaha · CodeFuxion. All Rights Reserved.</span>
+   <span>Designed & Developed with <span class="orange">♥</span> by CodeFuxion</span>
+  </div>
+ </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp-float" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20need%20a%20professional%20website." target="_blank" rel="noopener" aria-label="Chat with Abel on WhatsApp">
+ <svg viewBox="0 0 32 32">
+  <path d="M16 .5C7.44.5.5 7.43.5 15.98c0 2.73.72 5.4 2.08 7.75L.4 31.5l7.96-2.08a15.5 15.5 0 0 0 7.63 2.01h.01c8.55 0 15.5-6.95 15.5-15.5A15.4 15.4 0 0 0 16 .5zm0 28.3h-.01a12.8 12.8 0 0 1-6.52-1.78l-.47-.28-4.86 1.27 1.3-4.74-.31-.49a12.8 12.8 0 0 1-1.97-6.8C3.16 8.9 8.92 3.15 16 3.15c3.42 0 6.63 1.33 9.05 3.75a12.7 12.7 0 0 1 3.75 9.05c0 7.08-5.76 12.85-12.8 12.85zm7.04-9.62c-.38-.19-2.23-1.1-2.58-1.23-.35-.13-.6-.19-.86.19-.26.39-.99 1.23-1.22 1.49-.22.26-.45.29-.83.1-.39-.19-1.63-.6-3.1-1.91-1.15-1.03-1.92-2.3-2.14-2.68-.22-.39-.02-.6.17-.79.17-.17.39-.45.58-.67.19-.22.26-.39.39-.65.13-.26.06-.49-.03-.68-.1-.19-.86-2.07-1.18-2.84-.31-.75-.62-.65-.86-.66h-.73c-.26 0-.68.1-1.03.49-.35.39-1.35 1.33-1.35 3.23s1.38 3.75 1.57 4.01c.2.26 2.72 4.16 6.59 5.83.92.4 1.64.64 2.2.82.93.3 1.77.26 2.43.16.74-.11 2.23-.91 2.55-1.79.31-.88.31-1.62.22-1.78-.1-.16-.35-.26-.74-.45z"/>
+ </svg>
+</a>
+
+<script>
+// Sticky navigation
+const navbar=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+ navbar.classList.toggle('scrolled',window.scrollY>30);
+});
+
+// Mobile menu
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+
+menuBtn.addEventListener('click',()=>{
+ navLinks.classList.toggle('open');
+ menuBtn.textContent=navLinks.classList.contains('open')?'✕':'☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  navLinks.classList.remove('open');
+  menuBtn.textContent='☰';
+ });
+});
+
+// Scroll reveal animation
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// Automatic copyright year
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
 </body>
 </html>
