@@ -1,375 +1,669 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0A0A0A">
-<meta name="description" content="CodeFuxion by Abel Chiaha builds premium, fast websites for restaurants, hotels, schools, real estate, logistics, fintech and companies in Abuja, Nigeria.">
-<title>CodeFuxion — Abel Chiaha | Websites That Bring Customers</title>
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="CJ GRAND GROUP - CJ Grand Solutions Limited. Crypto exchange, premium real estate, automobiles and luxury merchandise in Lagos, Nigeria.">
+<title>CJ GRAND GROUP | The Grand Experience</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--black:#0A0A0A;--black2:#111;--orange:#FF6B00;--white:#fff;--grey:#F5F5F5;--muted:#999;--gold:#D6B36A;--line:rgba(255,255,255,.12);--max:1180px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:'Poppins',sans-serif;background:var(--black);color:var(--white);line-height:1.65;overflow-x:hidden}
-a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer}
-.container{width:min(var(--max),calc(100% - 44px));margin:auto}
-img{display:block;width:100%;object-fit:cover}
-.orange{color:var(--orange)}
-.topline{height:3px;background:linear-gradient(90deg,var(--orange),var(--gold),transparent)}
-.navbar{height:82px;position:sticky;top:0;z-index:1000;background:rgba(10,10,10,.91);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.nav-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
-.logo{font:800 25px 'Space Grotesk',sans-serif;letter-spacing:-1.2px;white-space:nowrap}
-.logo-dot{color:var(--orange)}
-.nav-links{display:flex;align-items:center;gap:27px;font-size:12px;font-weight:600;color:#c7c7c7}
-.nav-links a:hover{color:var(--orange)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border:1px solid transparent;border-radius:7px;font-weight:700;font-size:12px;transition:.25s;cursor:pointer}
-.btn:hover{transform:translateY(-3px)}
-.btn-orange{background:var(--orange);color:#fff;box-shadow:0 8px 25px rgba(255,107,0,.19)}
-.btn-outline{border-color:rgba(255,255,255,.28);color:#fff;background:transparent}
-.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
-.btn-dark{background:#171717;color:#fff;border-color:#303030}
-.menu-toggle{display:none;width:43px;height:43px;border:1px solid var(--line);border-radius:7px;background:#161616;color:white;font-size:22px}
-.hero{position:relative;min-height:700px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 80% 35%,rgba(255,107,0,.13),transparent 35%),linear-gradient(120deg,#0a0a0a 35%,#121212 100%)}
-.hero:after{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(255,107,0,.13);border-radius:50%;right:-120px;top:60px;box-shadow:0 0 0 65px rgba(255,107,0,.025),0 0 0 130px rgba(255,107,0,.018);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:55px;padding:95px 0 100px;position:relative;z-index:1}
-.availability{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border:1px solid rgba(255,107,0,.32);background:rgba(255,107,0,.08);border-radius:4px;color:#ffc08f;font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase}
-.availability:before{content:"";width:7px;height:7px;border-radius:50%;background:#36d783;box-shadow:0 0 0 5px rgba(54,215,131,.12)}
-.hero h1{font:700 clamp(44px,6.1vw,76px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-3px;margin:26px 0 20px;max-width:790px}
-.hero h1 span{color:var(--orange)}
-.hero-copy{max-width:660px;color:#aaa;font-size:14px;line-height:1.95}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero-stats{display:flex;gap:34px;margin-top:45px;padding-top:25px;border-top:1px solid var(--line);max-width:560px}
-.hero-stat strong{display:block;font:700 27px 'Space Grotesk';color:#fff}
-.hero-stat span{font-size:10px;color:#858585;font-weight:600}
-.profile-card{position:relative;max-width:340px;margin:auto;background:linear-gradient(145deg,#1b1b1b,#101010);border:1px solid #303030;border-radius:13px;padding:15px;box-shadow:0 30px 90px rgba(0,0,0,.5);transform:rotate(2deg)}
-.profile-photo{height:350px;border-radius:8px;overflow:hidden;background:linear-gradient(140deg,#282828,#171717);position:relative}
-.profile-photo img{height:100%;object-position:center}
-.profile-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.6))}
-.profile-meta{padding:17px 5px 5px}
-.profile-meta strong{font:700 17px 'Space Grotesk';display:block}
-.profile-meta span{font-size:11px;color:#999}
-.profile-tag{position:absolute;right:-23px;top:35px;background:var(--orange);color:white;padding:11px 14px;font-size:10px;font-weight:800;border-radius:5px;transform:rotate(4deg);box-shadow:0 10px 25px #000}
-.section{padding:100px 0}
-.section-light{background:var(--grey);color:var(--black)}
-.section-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}
-.kicker{font-size:10px;text-transform:uppercase;letter-spacing:2.5px;color:var(--orange);font-weight:800}
-.section-heading h2{font:700 clamp(32px,4vw,48px)/1.15 'Space Grotesk';letter-spacing:-1.6px;margin-top:10px}
-.section-heading p{max-width:390px;color:#888;font-size:12px;line-height:1.8}
-.section-light .section-heading p{color:#777}
-.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.project{background:#151515;border:1px solid #292929;border-radius:10px;overflow:hidden;transition:.3s}
-.project:hover{transform:translateY(-6px);border-color:rgba(255,107,0,.6);box-shadow:0 22px 50px rgba(0,0,0,.28)}
-.project-image{height:275px;position:relative;overflow:hidden;background:#202020}
-.project-image img{height:100%;transition:.5s}
-.project:hover .project-image img{transform:scale(1.04)}
-.project-label{position:absolute;left:16px;top:16px;background:rgba(10,10,10,.85);border:1px solid rgba(255,255,255,.16);padding:7px 10px;border-radius:4px;font-size:9px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
-.project-content{padding:23px}
-.project-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
-.project h3{font:700 21px 'Space Grotesk'}
-.project-price{font-size:9px;color:var(--orange);white-space:nowrap;font-weight:800;letter-spacing:.8px}
-.project-content p{font-size:12px;color:#999;margin:10px 0 19px;min-height:42px}
-.project-actions{display:flex;gap:9px;flex-wrap:wrap}
-.project-actions .btn{padding:10px 14px;font-size:10px}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.service{padding:25px 21px;background:#151515;border:1px solid #292929;border-radius:8px;transition:.25s}
-.service:hover{border-color:var(--orange);transform:translateY(-5px)}
-.service-icon{font-size:26px;margin-bottom:24px;display:block}
-.service h3{font:700 17px 'Space Grotesk';margin-bottom:9px}
-.service p{font-size:11px;color:#999;min-height:65px}
-.service .starting{display:block;color:var(--gold);font-size:11px;font-weight:700;margin:20px 0 15px}
-.service a{font-size:10px;color:var(--orange);font-weight:800}
-.pricing{background:#111}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-.plan{padding:30px 25px;border:1px solid #303030;border-radius:10px;background:#151515;position:relative;display:flex;flex-direction:column}
-.plan.featured{border-color:var(--orange);background:linear-gradient(160deg,rgba(255,107,0,.12),#151515 45%)}
-.popular{position:absolute;right:18px;top:18px;background:var(--orange);padding:5px 9px;border-radius:3px;font-size:8px;font-weight:900;letter-spacing:1px}
-.plan-name{font-size:11px;color:#aaa;font-weight:700;text-transform:uppercase;letter-spacing:1px}
-.plan-price{font:700 36px 'Space Grotesk';margin:12px 0 3px}
-.plan small{font-size:10px;color:#777}
-.plan-desc{font-size:11px;color:#999;margin:17px 0}
-.plan ul{list-style:none;display:grid;gap:12px;margin:10px 0 28px;flex:1}
-.plan li{font-size:11px;color:#ccc}
-.plan li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:9px}
-.plan .btn{width:100%}
-.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.process{padding:27px;border-left:2px solid var(--orange);background:#141414;border-radius:0 8px 8px 0}
-.process-number{font:700 37px 'Space Grotesk';color:#343434}
-.process h3{font:700 17px 'Space Grotesk';margin:12px 0 8px}
-.process p{font-size:11px;color:#999}
-.testimonial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.quote{padding:25px;background:#151515;border:1px solid #292929;border-radius:9px}
-.quote .stars{color:var(--gold);letter-spacing:3px;font-size:12px}
-.quote p{font-size:12px;color:#bbb;margin:17px 0 22px;line-height:1.9}
-.quote strong{display:block;font-size:11px}.quote span{font-size:10px;color:#888}
-.sample-note{font-size:10px;color:#888;margin-top:18px}
-.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}
-.about-art{min-height:360px;background:linear-gradient(145deg,#252525,#101010);border:1px solid #333;border-radius:10px;display:grid;place-items:center;position:relative;overflow:hidden}
-.about-art:before{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(255,107,0,.5);border-radius:50%;box-shadow:0 0 0 35px rgba(255,107,0,.04),0 0 0 70px rgba(255,107,0,.03)}
-.code-mark{font:900 85px 'Space Grotesk';color:var(--orange);position:relative;z-index:1;letter-spacing:-10px}
-.about-copy h2{font:700 clamp(32px,4vw,47px)/1.15 'Space Grotesk';margin:10px 0 18px;letter-spacing:-1.5px}
-.about-copy p{font-size:13px;color:#999;line-height:2;margin-bottom:14px}
-.about-pills{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
-.about-pills span{border:1px solid #333;border-radius:4px;padding:7px 11px;font-size:9px;color:#ccc;font-weight:700}
-.contact-section{background:linear-gradient(120deg,#17100b,#0d0d0d 60%);position:relative;overflow:hidden}
-.contact-section:after{content:"";position:absolute;width:500px;height:500px;border-radius:50%;border:1px solid rgba(255,107,0,.18);right:-190px;top:-220px;box-shadow:0 0 0 55px rgba(255,107,0,.025),0 0 0 110px rgba(255,107,0,.02)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;position:relative;z-index:1;align-items:center}
-.contact-copy h2{font:700 clamp(38px,5vw,58px)/1.08 'Space Grotesk';letter-spacing:-2px;margin:12px 0 18px}
-.contact-copy p{font-size:13px;color:#999;max-width:460px;margin-bottom:25px}
-.contact-details{display:grid;gap:12px;margin-top:25px}
-.contact-details a,.contact-details div{font-size:12px;color:#bbb}
-.contact-details b{display:inline-block;min-width:100px;color:#fff}
-.contact-form{padding:28px;background:#171717;border:1px solid #343434;border-radius:10px}
-.contact-form h3{font:700 20px 'Space Grotesk';margin-bottom:5px}
-.contact-form>p{font-size:10px;color:#888;margin-bottom:20px}
-.field{margin-bottom:14px}
-.field label{display:block;font-size:10px;color:#aaa;font-weight:700;margin-bottom:6px}
-.field input,.field textarea,.field select{width:100%;border:1px solid #383838;background:#101010;color:#fff;border-radius:5px;padding:12px 13px;outline:none;font-size:11px}
-.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--orange)}
-.field textarea{min-height:105px;resize:vertical}
-.contact-form .btn{width:100%}
-footer{background:#050505;padding:50px 0 20px;border-top:1px solid #222}
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding-bottom:35px}
-.footer-brand p{font-size:11px;color:#777;max-width:270px;margin-top:13px}
-footer h4{font-size:11px;color:#fff;margin-bottom:16px}
-.footer-links{display:grid;gap:10px}
-.footer-links a{font-size:10px;color:#888}
-.footer-links a:hover{color:var(--orange)}
-.footer-bottom{border-top:1px solid #222;padding-top:18px;display:flex;justify-content:space-between;gap:15px;color:#666;font-size:9px}
-.socials{display:flex;gap:14px}
-.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:1200;width:60px;height:60px;border-radius:50%;background:#25D366;border:3px solid #fff;display:grid;place-items:center;box-shadow:0 9px 30px rgba(0,0,0,.35);transition:.2s}
-.whatsapp-float:hover{transform:scale(1.08)}
-.whatsapp-float svg{width:33px;height:33px;fill:#fff}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
-.reveal.visible{opacity:1;transform:none}
-@media(max-width:1000px){.nav-links{gap:15px;font-size:11px}.services-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{gap:30px}}
-@media(max-width:760px){
-.container{width:calc(100% - 34px)}.navbar{height:72px}.logo{font-size:23px}.menu-toggle{display:block}
-.nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:15px 22px 22px;background:#0c0c0c;border-bottom:1px solid #292929;flex-direction:column;align-items:stretch;gap:0}
-.nav-links.open{display:flex}.nav-links a{padding:12px 2px;border-bottom:1px solid #202020;font-size:12px}.nav-links .btn{margin-top:13px;border:0}
-.hero{min-height:auto}.hero-grid{grid-template-columns:1fr;padding:78px 0 80px;gap:45px}.hero h1{font-size:clamp(43px,12vw,62px);letter-spacing:-2px}.hero-copy{font-size:12px}.profile-card{width:min(310px,85%)}.profile-photo{height:300px}
-.hero-stats{gap:20px;justify-content:space-between}.hero-stat strong{font-size:23px}.hero-stat span{font-size:9px}
-.section{padding:72px 0}.section-heading{display:block}.section-heading p{margin-top:14px}.work-grid{grid-template-columns:1fr}.project-image{height:230px}.services-grid{grid-template-columns:1fr 1fr;gap:10px}.service{padding:20px 15px}.service h3{font-size:15px}.service p{min-height:85px}
-.pricing-grid{grid-template-columns:1fr}.plan{padding:25px}.process-grid,.testimonial-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr;gap:30px}.about-art{min-height:260px}.code-mark{font-size:70px}
-.contact-grid{grid-template-columns:1fr;gap:30px}.contact-copy h2{font-size:45px}.contact-form{padding:22px 17px}
-.footer-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom{display:block;text-align:center}.socials{justify-content:center;margin-top:12px}
-.whatsapp-float{right:15px;bottom:15px;width:56px;height:56px}
+:root {
+ --black:#0a0a0a;
+ --dark:#111111;
+ --card:#171717;
+ --orange:#ff6a00;
+ --gold:#d8ad62;
+ --white:#ffffff;
+ --muted:#a7a7a7;
+ --line:rgba(255,255,255,.1);
+ --green:#25d366;
+ --radius:18px;
 }
-@media(max-width:390px){.services-grid{grid-template-columns:1fr}.service p{min-height:0}.project-top{display:block}.project-price{display:inline-block;margin-top:7px}.hero-actions .btn{width:100%}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--white);line-height:1.65;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button,input,select{font:inherit}
+button{cursor:pointer}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1160px,92%);margin:auto}
+.section{padding:95px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 48px}
+.eyebrow{display:inline-block;color:var(--orange);font-size:.75rem;font-weight:800;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.section-head h2{font:700 clamp(2rem,4vw,3.1rem)/1.15 'Playfair Display',serif;margin-bottom:16px}
+.section-head p{color:var(--muted)}
+.orange{color:var(--orange)}
+.gold{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 23px;border-radius:7px;font-size:.83rem;font-weight:800;letter-spacing:.5px;border:1px solid transparent;transition:.25s}
+.btn-orange{background:var(--orange);color:white}
+.btn-orange:hover{background:#e75e00;transform:translateY(-3px);box-shadow:0 10px 30px #ff6a0033}
+.btn-outline{border-color:#ffffff55;color:white;background:transparent}
+.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
+.btn-green{background:#25d366;color:#061a0c}
+.btn-green:hover{background:#1fb957;transform:translateY(-2px)}
+/* NAVIGATION */
+header{height:82px;position:fixed;z-index:1000;top:0;left:0;width:100%;background:rgba(10,10,10,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:11px;min-width:190px}
+.brand-mark{width:43px;height:43px;border:2px solid var(--orange);border-radius:50%;display:grid;place-items:center;color:var(--orange);font:800 1.2rem 'Playfair Display',serif}
+.brand-name{font-weight:800;line-height:1.1;letter-spacing:1.2px}
+.brand-name small{display:block;font-size:.57rem;color:var(--gold);letter-spacing:2.5px;margin-top:5px}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{font-size:.8rem;color:#ddd;font-weight:600;transition:.2s}
+.nav-links a:hover{color:var(--orange)}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.nav-actions .btn{padding:11px 16px;font-size:.72rem}
+.menu-toggle{display:none;background:none;border:0;color:white;font-size:1.7rem}
+/* HERO */
+.hero{min-height:790px;position:relative;display:flex;align-items:center;padding:145px 0 85px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.94) 39%,rgba(8,8,8,.35) 100%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;z-index:-2}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--black));z-index:-1}
+.hero-content{max-width:780px}
+.hero-label{color:var(--gold);font-size:.8rem;letter-spacing:4px;font-weight:800;margin-bottom:22px}
+.hero h1{font:800 clamp(3.1rem,8vw,6.5rem)/.99 'Playfair Display',serif;letter-spacing:-2px;margin-bottom:25px}
+.hero h1 span{color:var(--orange)}
+.hero-description{color:#ccc;font-size:1.04rem;max-width:590px;margin-bottom:33px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:65px;padding-top:28px;border-top:1px solid #ffffff26}
+.stat strong{display:block;font:700 1.65rem 'Playfair Display',serif;color:var(--gold)}
+.stat span{font-size:.72rem;color:#bbb;letter-spacing:1px;text-transform:uppercase}
+.hero-tag{position:absolute;right:6%;bottom:100px;border:1px solid #ffffff33;padding:17px 24px;background:#111a;backdrop-filter:blur(10px);font-size:.72rem;letter-spacing:3px;color:var(--gold)}
+/* ABOUT STRIP */
+.trust-strip{background:#151515;border-block:1px solid var(--line);padding:24px 0}
+.trust-items{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.trust-items span{color:#ccc;font-size:.78rem;font-weight:700;letter-spacing:1px}
+.trust-items i{color:var(--orange);font-style:normal;margin-right:8px}
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service-card{background:var(--card);border:1px solid var(--line);padding:30px 23px;border-radius:var(--radius);transition:.3s;position:relative;overflow:hidden}
+.service-card:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:#ff6a0010;right:-35px;top:-35px}
+.service-card:hover{transform:translateY(-7px);border-color:#ff6a0080}
+.service-icon{width:53px;height:53px;background:#ff6a001a;color:var(--orange);border-radius:13px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:22px}
+.service-card h3{font-size:1.12rem;margin-bottom:11px}
+.service-card p{font-size:.85rem;color:var(--muted);margin-bottom:22px}
+.service-link{color:var(--orange);font-size:.77rem;font-weight:800}
+/* CRYPTO */
+.crypto-section{background:linear-gradient(135deg,#17120e,#0e0e0e 65%);border-block:1px solid #ff6a0028}
+.crypto-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.crypto-copy h2{font:700 clamp(2.2rem,4vw,3.5rem)/1.15 'Playfair Display',serif;margin-bottom:20px}
+.crypto-copy p{color:var(--muted);margin-bottom:25px}
+.crypto-points{display:grid;gap:13px;margin-top:25px}
+.crypto-points span{font-size:.87rem;color:#ddd}
+.crypto-points b{color:var(--orange);margin-right:10px}
+.calculator{background:#1b1b1b;padding:32px;border:1px solid #ffffff19;border-radius:20px;box-shadow:0 25px 65px #0008}
+.calculator h3{font-size:1.3rem;margin-bottom:6px}
+.calculator>p{color:var(--muted);font-size:.8rem;margin-bottom:25px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.76rem;color:#ddd;font-weight:700;margin-bottom:8px}
+.field input,.field select{width:100%;padding:15px;background:#101010;border:1px solid #ffffff20;border-radius:8px;color:white;outline:none}
+.field input:focus,.field select:focus{border-color:var(--orange)}
+.field select option{background:#111}
+.result-box{background:#0c0c0c;border:1px solid #ff6a0055;padding:20px;border-radius:10px;margin:22px 0}
+.result-box span{color:var(--muted);font-size:.75rem}
+.result-box strong{display:block;font:700 2rem 'Playfair Display',serif;color:var(--gold);margin-top:5px;overflow-wrap:anywhere}
+.calc-note{font-size:.7rem!important;color:#999!important;margin-top:15px!important;line-height:1.6}
+.calculator .btn{width:100%}
+/* LISTINGS */
+.listing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.listing-card{background:var(--card);border:1px solid var(--line);border-radius:15px;overflow:hidden;transition:.3s}
+.listing-card:hover{transform:translateY(-6px);border-color:#ff6a0077}
+.listing-image{height:235px;position:relative;overflow:hidden;background:#222}
+.listing-image img{height:100%;transition:.5s}
+.listing-card:hover .listing-image img{transform:scale(1.06)}
+.listing-tag{position:absolute;top:15px;left:15px;background:var(--orange);color:white;padding:6px 11px;border-radius:4px;font-size:.65rem;font-weight:800;letter-spacing:1px}
+.listing-content{padding:23px}
+.listing-content h3{font-size:1.08rem;margin-bottom:7px}
+.location{font-size:.8rem;color:var(--muted);margin-bottom:15px}
+.price{font:700 1.45rem 'Playfair Display',serif;color:var(--gold);margin-bottom:20px}
+.listing-content .btn{width:100%;padding:12px;font-size:.75rem}
+.subsection-title{font:700 2rem 'Playfair Display',serif;margin-bottom:25px}
+.section-divider{margin:75px 0 55px;border:0;border-top:1px solid var(--line)}
+/* TEAM */
+.team-section{background:#111;border-block:1px solid var(--line)}
+.ceo-spotlight{display:grid;grid-template-columns:.9fr 1.1fr;background:#1a1a1a;border:1px solid #d8ad6240;border-radius:20px;overflow:hidden;margin-bottom:35px}
+.ceo-photo{min-height:390px;background:#222}
+.ceo-photo img{height:100%;object-position:center 25%}
+.ceo-copy{padding:45px;display:flex;flex-direction:column;justify-content:center}
+.ceo-copy .eyebrow{margin-bottom:14px}
+.ceo-copy h3{font:700 clamp(1.8rem,3vw,2.6rem) 'Playfair Display',serif;margin-bottom:7px}
+.ceo-copy .role{color:var(--gold);font-size:.85rem;margin-bottom:17px}
+.ceo-copy p{color:var(--muted);margin-bottom:20px}
+.ceo-quote{border-left:3px solid var(--orange);padding-left:17px;color:white;font:italic 1.1rem 'Playfair Display',serif}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.team-card{background:#1b1b1b;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.team-photo{height:240px;background:#272727}
+.team-photo img{height:100%;object-position:center 20%}
+.team-info{padding:19px}
+.team-info h3{font-size:.98rem;margin-bottom:6px}
+.team-info .role{font-size:.73rem;color:var(--gold);font-weight:700;margin-bottom:10px}
+.team-info p{font-size:.78rem;color:var(--muted)}
+/* TESTIMONIALS */
+.testimonial-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.testimonial{padding:32px;background:#171717;border:1px solid var(--line);border-radius:15px}
+.stars{color:var(--gold);letter-spacing:4px;margin-bottom:15px}
+.testimonial p{color:#ddd;font:italic 1.05rem/1.8 'Playfair Display',serif}
+.testimonial small{display:block;margin-top:18px;color:var(--orange);font-weight:800;letter-spacing:1px;font-size:.7rem}
+/* CTA */
+.final-cta{padding:70px 0;background:linear-gradient(110deg,#ff6a00,#b94b00);text-align:center}
+.final-cta h2{font:700 clamp(2rem,4vw,3rem) 'Playfair Display',serif;margin-bottom:13px}
+.final-cta p{color:#fff;margin-bottom:25px}
+.final-cta .btn{background:#0a0a0a;color:white}
+/* FOOTER */
+footer{background:#080808;border-top:5px solid var(--orange);padding:65px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:45px}
+.footer-brand p{font-size:.83rem;color:var(--muted);margin-top:20px;max-width:300px}
+.footer-col h4{color:var(--gold);font-size:.8rem;letter-spacing:1.5px;margin-bottom:20px}
+.footer-col a,.footer-col p{display:block;font-size:.8rem;color:#aaa;margin-bottom:12px;transition:.2s;overflow-wrap:anywhere}
+.footer-col a:hover{color:var(--orange)}
+.footer-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:.72rem;color:#777}
+.footer-bottom strong{color:var(--orange)}
+/* WHATSAPP */
+.whatsapp-float{position:fixed;bottom:25px;right:24px;z-index:999;width:60px;height:60px;background:#25d366;color:#061a0c;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 30px #0009;transition:.25s}
+.whatsapp-float:hover{transform:scale(1.1)}
+.whatsapp-float svg{width:30px;height:30px;fill:currentColor}
+@media(max-width:1000px){
+ .nav-links{gap:14px}.nav-links a{font-size:.74rem}
+ .services-grid{grid-template-columns:repeat(2,1fr)}
+ .team-grid{grid-template-columns:repeat(2,1fr)}
+ .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+ header{height:72px}
+ .menu-toggle{display:block}
+ .nav-actions{display:none}
+ .nav-links{display:none;position:absolute;top:71px;left:0;width:100%;background:#101010;padding:22px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:13px 0;border-bottom:1px solid #ffffff12;font-size:.9rem}
+ .hero{min-height:730px;padding-top:125px}
+ .hero:before{background:linear-gradient(90deg,#080808 0%,rgba(8,8,8,.88) 70%,rgba(8,8,8,.55)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80') center/cover}
+ .hero h1{font-size:clamp(3rem,12vw,4.5rem)}
+ .hero-description{font-size:.93rem}
+ .hero-tag{display:none}
+ .hero-stats{gap:22px;margin-top:43px}
+ .stat strong{font-size:1.35rem}
+ .section{padding:70px 0}
+ .crypto-layout{grid-template-columns:1fr;gap:35px}
+ .listing-grid{grid-template-columns:1fr}
+ .listing-image{height:250px}
+ .ceo-spotlight{grid-template-columns:1fr}
+ .ceo-photo{height:350px;min-height:0}
+ .ceo-copy{padding:28px}
+ .testimonial-grid{grid-template-columns:1fr}
+ .trust-items{justify-content:center;gap:15px 25px}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:30px 18px}
+}
+@media(max-width:480px){
+ .container{width:90%}
+ .brand{min-width:0}
+ .brand-mark{width:39px;height:39px}
+ .brand-name{font-size:.84rem}
+ .brand-name small{font-size:.5rem}
+ .hero{min-height:720px}
+ .hero-buttons{flex-direction:column;align-items:stretch}
+ .hero-buttons .btn{width:100%}
+ .hero-stats{gap:17px}
+ .stat span{font-size:.61rem}
+ .services-grid{grid-template-columns:1fr}
+ .service-card{padding:25px}
+ .calculator{padding:23px 18px}
+ .calculator .result-box strong{font-size:1.65rem}
+ .team-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .team-photo{height:180px}
+ .team-info{padding:13px}
+ .team-info h3{font-size:.85rem}
+ .team-info .role{font-size:.68rem}
+ .team-info p{font-size:.72rem}
+ .footer-grid{grid-template-columns:1fr}
+ .footer-bottom{flex-direction:column}
+ .whatsapp-float{width:54px;height:54px;right:16px;bottom:17px}
+}
 </style>
 </head>
+
 <body>
-<div class="topline"></div>
-<header class="navbar">
-  <div class="container nav-inner">
-    <a href="#home" class="logo">CodeFuxion<span class="logo-dot">.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">Home</a><a href="#work">My Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
-      <a href="#contact" class="btn btn-orange">Hire Me ↗</a>
-    </nav>
+
+<header>
+ <div class="container nav">
+  <a href="#home" class="brand">
+   <div class="brand-mark">CJ</div>
+   <div class="brand-name">CJ GRAND GROUP<small>THE GRAND EXPERIENCE</small></div>
+  </a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">Home</a>
+   <a href="#services">Services</a>
+   <a href="#crypto">Crypto</a>
+   <a href="#real-estate">Real Estate</a>
+   <a href="#autos">Autos</a>
+   <a href="#team">Our Team</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+   <a class="btn btn-orange" href="https://wa.me/2348101333244" target="_blank" rel="noopener">LET'S TALK ↗</a>
   </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+ </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <span class="availability">Available For New Projects in Abuja</span>
-      <h1>I Build Websites That <span>Bring Customers.</span></h1>
-      <p class="hero-copy">My name is Abel Chiaha. I help restaurants, hotels, schools, real estate, logistics, fintech and companies in Abuja get more customers with fast, beautiful websites and WhatsApp ordering. Your website can be ready in 3 days for focused projects, depending on scope and content.</p>
-      <div class="hero-actions"><a class="btn btn-orange" href="#work">View My Work <span>↗</span></a><a class="btn btn-outline" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20website%20for%20my%20business" target="_blank" rel="noopener">◉ Chat Me on WhatsApp</a></div>
-      <div class="hero-stats">
-        <div class="hero-stat"><strong>8+</strong><span>Projects Done</span></div><div class="hero-stat"><strong>3 Days</strong><span>Typical Delivery*</span></div><div class="hero-stat"><strong>100%</strong><span>Mobile Friendly</span></div>
-      </div>
-    </div>
-    <div class="profile-card reveal">
-      <div class="profile-photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=850&q=88" alt="Professional portrait placeholder for Abel Chiaha" loading="eager"></div>
-      <div class="profile-meta"><strong>Abel Chiaha</strong><span>Web Developer · Abuja, Nigeria</span></div>
-      <div class="profile-tag">BUILDING FOR GROWTH ↗</div>
-    </div>
+ <div class="container">
+  <div class="hero-content">
+   <div class="hero-label">CJ GRAND SOLUTIONS LIMITED · LAGOS, NIGERIA</div>
+   <h1>ONE GROUP.<br><span>EVERY GRAND</span><br>SOLUTION.</h1>
+   <p class="hero-description">From digital asset exchange to premium real estate, automobiles and luxury merchandise — experience a world of possibilities under one trusted group.</p>
+   <div class="hero-buttons">
+    <a href="#crypto" class="btn btn-orange">START EXCHANGE ↗</a>
+    <a href="https://wa.me/2348101333244?text=Hello%20CJ%20Grand%20Group%2C%20I%20would%20like%20to%20make%20an%20enquiry." class="btn btn-outline" target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+   </div>
+   <div class="hero-stats">
+    <div class="stat"><strong>04</strong><span>Business divisions</span></div>
+    <div class="stat"><strong>01</strong><span>Grand experience</span></div>
+    <div class="stat"><strong>LAGOS</strong><span>Our home base</span></div>
+   </div>
   </div>
+ </div>
+ <div class="hero-tag">EXCELLENCE · TRUST · VALUE</div>
 </section>
 
-<section class="section" id="work">
-  <div class="container">
-    <div class="section-heading reveal"><div><span class="kicker">Selected projects</span><h2>Work that works.</h2></div><p>Practical websites built around what customers need to do: discover your business, explore your offer and contact you without friction.</p></div>
-    <div class="work-grid">
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=88" alt="Restaurant dining and food service website preview" loading="lazy"><span class="project-label">Restaurant Website</span></div>
-        <div class="project-content"><div class="project-top"><h3>The Golden Pot Abuja</h3><span class="project-price">RESTAURANT</span></div><p>Customers see the menu, add food to cart and order directly on WhatsApp.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/golden-pot-abuja/" target="_blank" rel="noopener">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('The Golden Pot Abuja — Restaurant Website')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=88" alt="Modern luxury property interior" loading="lazy"><span class="project-label">Real Estate Website</span></div>
-        <div class="project-content"><div class="project-top"><h3>Prime Haven Estates Abuja</h3><span class="project-price">REAL ESTATE</span></div><p>Clients search properties, see prices and book a free inspection on WhatsApp.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/prime-haven-estates/" target="_blank" rel="noopener">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('Prime Haven Estates Abuja — Real Estate Website')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1100&q=88" alt="Premium hotel pool and hospitality setting" loading="lazy"><span class="project-label">Hotel Website</span></div>
-        <div class="project-content"><div class="project-top"><h3>Golden Crown Hotel Abuja</h3><span class="project-price">HOTEL</span></div><p>Guests see rooms and prices, then book rooms directly on WhatsApp.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/golden-crown-hotel/" target="_blank" rel="noopener">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('Golden Crown Hotel Abuja — Hotel Website')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1100&q=88" alt="Bright modern classroom setting" loading="lazy"><span class="project-label">School Website</span></div>
-        <div class="project-content"><div class="project-top"><h3>BrightPath Academy Abuja</h3><span class="project-price">SCHOOL</span></div><p>Parents see classes and fees, then apply for admission directly on WhatsApp.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/brightpath-academy/" target="_blank" rel="noopener">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('BrightPath Academy Abuja — School Website')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1100&q=88" alt="Modern logistics warehouse and parcel operations" loading="lazy"><span class="project-label">Logistics</span></div>
-        <div class="project-content"><div class="project-top"><h3>SwiftMove Logistics Abuja</h3><span class="project-price">LOGISTICS</span></div><p>Customers book deliveries, track parcels and request instant delivery quotes through WhatsApp.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/swiftmove-logistics/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('SwiftMove Logistics Abuja — Logistics Website')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1100&q=88" alt="Digital payment and fintech transaction experience" loading="lazy"><span class="project-label">Fintech</span></div>
-        <div class="project-content"><div class="project-top"><h3>FlexPay Nigeria</h3><span class="project-price">FINTECH · DEMO CONCEPT</span></div><p>Fintech demo concept showcasing transfers, bill payments, savings and loan experiences. Demo Concept — not a real financial service.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/flexpay-nigeria/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('FlexPay Nigeria — Fintech Website / Demo Concept')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=88" alt="Modern corporate office interior" loading="lazy"><span class="project-label">Company</span></div>
-        <div class="project-content"><div class="project-top"><h3>PrimeEdge Group Abuja</h3><span class="project-price">COMPANY</span></div><p>Corporate website for a diversified group spanning real estate, construction, logistics and technology.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/primeedge-group/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('PrimeEdge Group Abuja — Corporate Company Website')">Order Similar</button></div></div>
-      </article>
-      <article class="project reveal">
-        <div class="project-image"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=88" alt="Code editor on a developer workstation" loading="lazy"><span class="project-label">Portfolio</span></div>
-        <div class="project-content"><div class="project-top"><h3>CodeFuxion</h3><span class="project-price">PORTFOLIO</span></div><p>You are viewing it now — I built this portfolio too, to showcase my work and help clients get in touch.</p><div class="project-actions"><a class="btn btn-outline" href="https://codefuxion.github.io/" target="_blank" rel="noopener noreferrer">View Live Site ↗</a><button class="btn btn-orange" onclick="orderProject('CodeFuxion — Personal Developer Portfolio Website')">Order Similar</button></div></div>
-      </article>
-    </div>
+<div class="trust-strip">
+ <div class="container trust-items">
+  <span><i>✦</i> CUSTOMER FIRST</span>
+  <span><i>✦</i> PREMIUM SOLUTIONS</span>
+  <span><i>✦</i> TRUST & TRANSPARENCY</span>
+  <span><i>✦</i> THE GRAND EXPERIENCE</span>
+ </div>
+</div>
+
+<section class="section" id="services">
+ <div class="container">
+  <div class="section-head">
+   <span class="eyebrow">WHAT WE DO</span>
+   <h2>One Group. <span class="orange">Four Grand Divisions.</span></h2>
+   <p>Integrated services designed to make your financial, property, mobility and lifestyle goals easier to achieve.</p>
   </div>
+  <div class="services-grid">
+   <article class="service-card">
+    <div class="service-icon">₿</div>
+    <h3>CJ Grand Exchange</h3>
+    <p>Buy and sell Bitcoin, USDT, ETH and gift cards. Competitive rates and convenient naira payout.</p>
+    <a class="service-link" href="#crypto">START TRADING →</a>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">⌂</div>
+    <h3>CJGrand Homes</h3>
+    <p>Premium properties, serviced apartments, land and homes with a focus on verified documentation.</p>
+    <a class="service-link" href="#real-estate">EXPLORE PROPERTIES →</a>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">◈</div>
+    <h3>CJGrand Autos</h3>
+    <p>Foreign used and brand-new cars, direct import services and vehicle inspection.</p>
+    <a class="service-link" href="#autos">EXPLORE VEHICLES →</a>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">◇</div>
+    <h3>Grand Merchandise</h3>
+    <p>Electronics, luxury goods and general merchandise selected for quality and value.</p>
+    <a class="service-link" href="#contact">MAKE AN ENQUIRY →</a>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section section-light" id="services">
-  <div class="container">
-    <div class="section-heading reveal"><div><span class="kicker">What I build</span><h2>Digital tools for real business.</h2></div><p>From a clean online presence to a conversion-focused customer journey, get a website built to support your next stage of growth.</p></div>
-    <div class="services-grid">
-      <article class="service reveal"><span class="service-icon">◈</span><h3>Restaurant Website</h3><p>Digital menus, food galleries, cart-style ordering and WhatsApp checkout for restaurants.</p><span class="starting">From ₦80,000</span><a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20Restaurant%20Website." target="_blank" rel="noopener">LET'S DISCUSS ↗</a></article>
-      <article class="service reveal"><span class="service-icon">⌂</span><h3>Hotel Website</h3><p>Room showcases, rates, photo galleries, booking enquiries and map integration.</p><span class="starting">From ₦80,000</span><a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20Hotel%20Website." target="_blank" rel="noopener">LET'S DISCUSS ↗</a></article>
-      <article class="service reveal"><span class="service-icon">▤</span><h3>School Website</h3><p>School information, classes, fees, admissions and parent enquiry journeys.</p><span class="starting">From ₦80,000</span><a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20School%20Website." target="_blank" rel="noopener">LET'S DISCUSS ↗</a></article>
-      <article class="service reveal"><span class="service-icon">⌖</span><h3>Real Estate Website</h3><p>Property listings, pricing, galleries, inspection requests and lead capture.</p><span class="starting">From ₦80,000</span><a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20Real%20Estate%20Website." target="_blank" rel="noopener">LET'S DISCUSS ↗</a></article>
-      <article class="service reveal"><span class="service-icon">⇢</span><h3>Logistics Website</h3><p>Delivery booking, parcel information, service areas and instant WhatsApp quotes.</p><span class="starting">From ₦80,000</span><a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20Logistics%20Website." target="_blank" rel="noopener">LET'S DISCUSS ↗</a></article>
-      <article class="service reveal"><span class="service-icon">⌘</span><h3>Fintech & Company Website</h3><p>Professional corporate pages, product showcases, fintech demos and enquiry flows.</p><span class="starting">From ₦80,000</span><a href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20to%20discuss%20a%20Fintech%20%26%20Company%20Website." target="_blank" rel="noopener">LET'S DISCUSS ↗</a></article>
-    </div>
+<section class="section crypto-section" id="crypto">
+ <div class="container crypto-layout">
+  <div class="crypto-copy">
+   <span class="eyebrow">CJ GRAND EXCHANGE</span>
+   <h2>Your Digital Assets.<br><span class="orange">Your Naira. Your Way.</span></h2>
+   <p>Exchange your digital assets and gift cards with a simple WhatsApp enquiry. Select an asset, enter an amount and send your trade details to our team.</p>
+   <div class="crypto-points">
+    <span><b>✓</b> Bitcoin, USDT and Ethereum</span>
+    <span><b>✓</b> Gift card exchange enquiries</span>
+    <span><b>✓</b> Convenient WhatsApp communication</span>
+    <span><b>✓</b> Naira payout arrangements</span>
+   </div>
   </div>
+  <div class="calculator">
+   <h3>Crypto Rate Calculator</h3>
+   <p>Estimate your exchange value before contacting us.</p>
+   <div class="field">
+    <label for="asset">SELECT ASSET</label>
+    <select id="asset">
+     <option value="USDT">USDT (Tether)</option>
+     <option value="BTC">Bitcoin (BTC)</option>
+     <option value="ETH">Ethereum (ETH)</option>
+     <option value="GIFT">Gift Card (USD value)</option>
+    </select>
+   </div>
+   <div class="field">
+    <label for="amount">AMOUNT</label>
+    <input id="amount" type="number" min="0" step="any" placeholder="Enter amount" inputmode="decimal">
+   </div>
+   <div class="result-box">
+    <span>ESTIMATED NAIRA VALUE</span>
+    <strong id="result">₦0.00</strong>
+    <span id="rateLabel">Indicative rate · USDT</span>
+   </div>
+   <button class="btn btn-green" id="tradeBtn" type="button">TRADE NOW ON WHATSAPP ↗</button>
+   <p class="calc-note">Rates fluctuate. No guaranteed investment returns. Calculator figures are indicative estimates only, not live quotes. Confirm the current rate with CJ Grand Exchange before trading. Gift card rates vary by card type and region.</p>
+  </div>
+ </div>
 </section>
 
-<section class="section pricing" id="pricing">
-  <div class="container">
-    <div class="section-heading reveal"><div><span class="kicker">Straightforward packages</span><h2>Choose your next move.</h2></div><p>Clear starting packages. Final quotes depend on content, functionality, integrations and project scope.</p></div>
-    <div class="pricing-grid">
-      <article class="plan reveal"><span class="plan-name">01 / Basic</span><div class="plan-price">₦80,000</div><small>One-time starting price</small><p class="plan-desc">A strong, professional online home for your business.</p><ul><li>1–5 responsive pages</li><li>WhatsApp contact button</li><li>Contact details and enquiry CTA</li><li>Basic on-page SEO setup</li><li>Typical 3-day delivery*</li></ul><button class="btn btn-outline" onclick="orderPlan('Basic Website','₦80,000')">Order This Plan on WhatsApp ↗</button></article>
-      <article class="plan featured reveal"><span class="popular">MOST POPULAR</span><span class="plan-name">02 / Standard</span><div class="plan-price">₦150,000</div><small>One-time starting price</small><p class="plan-desc">More room to showcase your services and convert enquiries.</p><ul><li>Up to 10 pages</li><li>WhatsApp ordering / enquiry flow</li><li>Cart-style interaction where suitable</li><li>Google Maps integration</li><li>Mobile-first responsive design</li><li>Typical 3-day delivery*</li></ul><button class="btn btn-orange" onclick="orderPlan('Standard Website','₦150,000')">Order This Plan on WhatsApp ↗</button></article>
-      <article class="plan reveal"><span class="plan-name">03 / Premium</span><div class="plan-price">₦250,000</div><small>One-time starting price</small><p class="plan-desc">A fuller brand launch package for businesses ready to stand out.</p><ul><li>Everything in Growth</li><li>Logo design</li><li>Google Business Profile setup assistance</li><li>Social media setup assistance</li><li>One month post-launch support</li><li>Advanced custom sections</li></ul><button class="btn btn-outline" onclick="orderPlan('Premium Website','₦250,000')">Order This Plan on WhatsApp ↗</button></article>
-    </div>
+<section class="section" id="real-estate">
+ <div class="container">
+  <div class="section-head">
+   <span class="eyebrow">CJGRAND HOMES</span>
+   <h2>Find Your <span class="orange">Grand Address.</span></h2>
+   <p>Discover selected residential and investment opportunities in prime Lagos locations.</p>
   </div>
+  <div class="listing-grid">
+   <article class="listing-card">
+    <div class="listing-image">
+     <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Modern luxury duplex exterior with landscaped entrance" loading="lazy">
+     <span class="listing-tag">LUXURY HOME</span>
+    </div>
+    <div class="listing-content">
+     <h3>4-Bed Luxury Duplex</h3>
+     <div class="location">⌖ Lekki, Lagos</div>
+     <div class="price">₦185,000,000</div>
+     <a class="btn btn-orange" href="https://wa.me/2348101333244?text=Hello%20CJGrand%20Homes%2C%20I%20am%20interested%20in%20the%204-Bed%20Luxury%20Duplex%20in%20Lekki%20priced%20at%20NGN185%2C000%2C000.%20Please%20share%20more%20details." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP ↗</a>
+    </div>
+   </article>
+   <article class="listing-card">
+    <div class="listing-image">
+     <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85" alt="Contemporary furnished apartment living room interior" loading="lazy">
+     <span class="listing-tag">SERVICED APARTMENT</span>
+    </div>
+    <div class="listing-content">
+     <h3>2-Bed Serviced Apartment</h3>
+     <div class="location">⌖ Ikoyi, Lagos</div>
+     <div class="price">₦120,000 <small style="font-size:.7rem;color:#aaa">/ night</small></div>
+     <a class="btn btn-orange" href="https://wa.me/2348101333244?text=Hello%20CJGrand%20Homes%2C%20I%20am%20interested%20in%20the%202-Bed%20Serviced%20Apartment%20in%20Ikoyi%20at%20NGN120%2C000%20per%20night.%20Please%20share%20availability." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP ↗</a>
+    </div>
+   </article>
+   <article class="listing-card">
+    <div class="listing-image">
+     <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Open dry plot of land with natural ground and clear horizon" loading="lazy">
+     <span class="listing-tag">LAND INVESTMENT</span>
+    </div>
+    <div class="listing-content">
+     <h3>Full Plot of Land</h3>
+     <div class="location">⌖ Ibeju-Lekki, Lagos</div>
+     <div class="price">₦28,000,000</div>
+     <a class="btn btn-orange" href="https://wa.me/2348101333244?text=Hello%20CJGrand%20Homes%2C%20I%20am%20interested%20in%20the%20Full%20Plot%20of%20Land%20in%20Ibeju-Lekki%20priced%20at%20NGN28%2C000%2C000.%20Please%20share%20details." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP ↗</a>
+    </div>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section" id="process">
-  <div class="container">
-    <div class="section-heading reveal"><div><span class="kicker">Simple process</span><h2>From idea to online in 3 steps.</h2></div><p>No complicated process. We agree on what your business needs, build it and get it ready to welcome customers.</p></div>
-    <div class="process-grid">
-      <article class="process reveal"><div class="process-number">01</div><h3>Chat Me on WhatsApp</h3><p>Tell me about your business, your goals and the kind of website you need. We agree on scope and price.</p></article>
-      <article class="process reveal"><div class="process-number">02</div><h3>I Build in 3 Days</h3><p>I create the design and functionality, sharing progress for your feedback. Many focused projects take around 3 days.</p></article>
-      <article class="process reveal"><div class="process-number">03</div><h3>You Approve & Go Live</h3><p>After your review and final approval, we publish your website and help you take the next step online.</p></article>
-    </div>
+<section class="section" id="autos" style="background:#111;border-block:1px solid var(--line)">
+ <div class="container">
+  <div class="section-head">
+   <span class="eyebrow">CJGRAND AUTOS</span>
+   <h2>Drive Something <span class="orange">Exceptional.</span></h2>
+   <p>Quality vehicles, direct import options and inspection support for your next purchase.</p>
   </div>
+  <div class="listing-grid">
+   <article class="listing-card">
+    <div class="listing-image">
+     <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85" alt="Black BMW SUV vehicle" loading="lazy">
+     <span class="listing-tag">PREMIUM SUV</span>
+    </div>
+    <div class="listing-content">
+     <h3>BMW X5 2022</h3>
+     <div class="location">⌖ Foreign Used / Premium SUV</div>
+     <div class="price">₦95,000,000</div>
+     <a class="btn btn-orange" href="https://wa.me/2348101333244?text=Hello%20CJGrand%20Autos%2C%20I%20am%20interested%20in%20the%202022%20BMW%20X5%20priced%20at%20NGN95%2C000%2C000.%20Please%20share%20details." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP ↗</a>
+    </div>
+   </article>
+   <article class="listing-card">
+    <div class="listing-image">
+     <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=900&q=85" alt="White Toyota-style pickup truck" loading="lazy">
+     <span class="listing-tag">UTILITY VEHICLE</span>
+    </div>
+    <div class="listing-content">
+     <h3>Toyota Hilux 2021</h3>
+     <div class="location">⌖ Foreign Used / Pickup</div>
+     <div class="price">₦68,000,000</div>
+     <a class="btn btn-orange" href="https://wa.me/2348101333244?text=Hello%20CJGrand%20Autos%2C%20I%20am%20interested%20in%20the%202021%20Toyota%20Hilux%20priced%20at%20NGN68%2C000%2C000.%20Please%20share%20details." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP ↗</a>
+    </div>
+   </article>
+   <article class="listing-card">
+    <div class="listing-image">
+     <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=900&q=85" alt="White luxury Lexus-style SUV" loading="lazy">
+     <span class="listing-tag">LUXURY SUV</span>
+    </div>
+    <div class="listing-content">
+     <h3>Lexus RX 2023</h3>
+     <div class="location">⌖ Foreign Used / Luxury SUV</div>
+     <div class="price">₦145,000,000</div>
+     <a class="btn btn-orange" href="https://wa.me/2348101333244?text=Hello%20CJGrand%20Autos%2C%20I%20am%20interested%20in%20the%202023%20Lexus%20RX%20priced%20at%20NGN145%2C000%2C000.%20Please%20share%20details." target="_blank" rel="noopener">ENQUIRE ON WHATSAPP ↗</a>
+    </div>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section" style="background:#101010" id="testimonials">
-  <div class="container">
-    <div class="section-heading reveal"><div><span class="kicker">Client experience</span><h2>Good work. Clear communication.</h2></div><p>A great project is about more than design. It is about understanding the business and making the experience useful.</p></div>
-    <div class="testimonial-grid">
-      <article class="quote reveal"><div class="stars">★★★★★</div><p>“The restaurant website gives customers an easier way to find our menu and place orders. It creates a more direct path from seeing the food to contacting us.”</p><strong>Golden Pot Owner</strong><span>The Golden Pot Abuja · Sample testimonial</span></article>
-      <article class="quote reveal"><div class="stars">★★★★★</div><p>“Guests can now view our rooms and rates before reaching out. The website makes our hotel easier to discover and enquire about.”</p><strong>Golden Crown Manager</strong><span>Golden Crown Hotel Abuja · Sample testimonial</span></article>
-      <article class="quote reveal"><div class="stars">★★★★★</div><p>“Parents have a clearer place to learn about our school, review classes and fees, and make admission enquiries.”</p><strong>BrightPath Principal</strong><span>BrightPath Academy Abuja · Sample testimonial</span></article>
-      <article class="quote reveal"><div class="stars">★★★★★</div><p>“The website helps customers understand our delivery services and request quotes quickly. It gives our business a more professional online presence.”</p><strong>SwiftMove Owner</strong><span>SwiftMove Logistics Abuja · Sample testimonial</span></article>
-    </div>
-    <p class="sample-note">Important: These are illustrative placeholder testimonials, not verified customer endorsements. Replace them with approved client quotes before publishing.</p>
+<section class="section team-section" id="team">
+ <div class="container">
+  <div class="section-head">
+   <span class="eyebrow">THE PEOPLE BEHIND THE VISION</span>
+   <h2>Leadership With <span class="orange">Purpose.</span></h2>
+   <p>Meet the people driving the vision, standards and day-to-day excellence of CJ Grand Group.</p>
   </div>
+
+  <div class="ceo-spotlight">
+   <div class="ceo-photo">
+    <img src="ceo.jpg" alt="Nwadisia Christian Uchechukwu, Chief Executive Officer" loading="lazy">
+   </div>
+   <div class="ceo-copy">
+    <span class="eyebrow">CEO SPOTLIGHT</span>
+    <h3>Nwadisia Christian Uchechukwu</h3>
+    <div class="role">Chief Executive Officer</div>
+    <p>Visionary leader steering CJ GRAND SOLUTIONS LIMITED towards excellence.</p>
+    <div class="ceo-quote">"We don't just do business. We deliver The Grand Experience."</div>
+   </div>
+  </div>
+
+  <div class="team-grid">
+   <article class="team-card">
+    <div class="team-photo"><img src="coo.jpg" alt="Mrs Nwadisia Amarachi" loading="lazy"></div>
+    <div class="team-info">
+     <h3>Mrs Nwadisia Amarachi</h3>
+     <div class="role">Chief Operating Officer</div>
+     <p>Strategic operations leader ensuring seamless execution</p>
+    </div>
+   </article>
+   <article class="team-card">
+    <div class="team-photo"><img src="tula.jpg" alt="Engr. Emmanuel A. Adetula" loading="lazy"></div>
+    <div class="team-info">
+     <h3>Engr. Emmanuel A. Adetula</h3>
+     <div class="role">Executive Assistant to the CEO &amp; COO</div>
+     <p>Executive assistant providing strategic support to leadership</p>
+    </div>
+   </article>
+   <article class="team-card">
+    <div class="team-photo"><img src="tocs.jpg" alt="Obed Tochukwu Odoh" loading="lazy"></div>
+    <div class="team-info">
+     <h3>Obed Tochukwu Odoh</h3>
+     <div class="role">Head of Operations / Supervisor</div>
+     <p>Operations specialist overseeing all divisions</p>
+    </div>
+   </article>
+   <article class="team-card">
+    <div class="team-photo"><img src="hrm.jpg" alt="Okoku Ngozi Peace. O." loading="lazy"></div>
+    <div class="team-info">
+     <h3>Okoku Ngozi Peace. O.</h3>
+     <div class="role">Human Resource Manager</div>
+     <p>HR leader building and nurturing our talented team</p>
+    </div>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section" id="about">
-  <div class="container about-grid">
-    <div class="about-art reveal"><div class="code-mark">&lt;/&gt;</div></div>
-    <div class="about-copy reveal"><span class="kicker">A little about me</span><h2>I'm Abel. I make the web work for business.</h2>
-      <p>I be Abel Chiaha from Abuja, the developer behind CodeFuxion. I dey help small businesses go online with clean, fast websites wey make am easy for customers to find you, trust your business and reach you.</p>
-      <p>I work with restaurants, hotels, schools, real estate brands, logistics companies, fintech ideas and growing businesses. No big grammar — I listen to wetin your business need, build am well and make it easy for customers to take action.</p>
-      <p>No big grammar, just clean website wey dey bring customers.</p>
-      <div class="about-pills"><span>WEB DEVELOPMENT</span><span>RESPONSIVE DESIGN</span><span>WHATSAPP INTEGRATION</span><span>BUSINESS WEBSITES</span></div>
-      <a class="btn btn-orange" href="#contact">Let's Work Together ↗</a>
-    </div>
+<section class="section" id="testimonials">
+ <div class="container">
+  <div class="section-head">
+   <span class="eyebrow">CLIENT EXPERIENCES</span>
+   <h2>Trust Is Our <span class="orange">Greatest Currency.</span></h2>
+   <p>Every interaction should reflect the standards behind The Grand Experience.</p>
   </div>
+  <div class="testimonial-grid">
+   <article class="testimonial">
+    <div class="stars">★★★★★</div>
+    <p>"CJGrand Financial Services made our currency exchange seamless. The rates are competitive and the service is incredibly fast. Highly recommended!"</p>
+    <small>CJ GRAND EXCHANGE CLIENT</small>
+   </article>
+   <article class="testimonial">
+    <div class="stars">★★★★★</div>
+    <p>"From crypto to real estate, CJ Grand Solutions provides integrated solutions."</p>
+    <small>CJ GRAND GROUP CLIENT</small>
+   </article>
+  </div>
+ </div>
 </section>
 
-<section class="section contact-section" id="contact">
-  <div class="container contact-grid">
-    <div class="contact-copy reveal"><span class="kicker">Have a project in mind?</span><h2>Let's Build <span class="orange">Yours</span> Today.</h2><p>Tell me what you do and what you want your website to achieve. Let's turn that idea into a clean, professional online experience.</p>
-      <a class="btn btn-orange" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener">◉ Start on WhatsApp</a>
-      <div class="contact-details"><a href="tel:+2347049365202"><b>Phone / WhatsApp</b> +234 704 936 5202</a><a href="mailto:hello@codefuxion.com"><b>Email</b> hello@codefuxion.com</a><div><b>Location</b> Abuja, Nigeria</div><a href="https://github.com/codefuxion" target="_blank" rel="noopener"><b>GitHub</b> github.com/codefuxion</a><a href="https://instagram.com/codefuxion" target="_blank" rel="noopener"><b>Instagram</b> @codefuxion</a><a href="https://www.tiktok.com/@codefuxion" target="_blank" rel="noopener"><b>TikTok</b> @codefuxion</a></div>
-    </div>
-    <form class="contact-form reveal" id="contactForm">
-      <h3>Tell me about your project</h3><p>Fill this in and WhatsApp will open with your message prepared.</p>
-      <div class="field"><label for="name">Your Name *</label><input id="name" name="name" required placeholder="Full name"></div>
-      <div class="field"><label for="business">Business Name</label><input id="business" name="business" placeholder="Your business or brand"></div>
-      <div class="field"><label for="service">What do you need? *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Business Website</option><option>Restaurant Website</option><option>Hotel Website</option><option>School Website</option><option>Real Estate Website</option><option>Logistics Website</option><option>Fintech / Company Website</option><option>Website Redesign</option><option>Other / Custom Project</option></select></div>
-      <div class="field"><label for="budget">Estimated Budget</label><select id="budget" name="budget"><option value="Not sure yet">Not sure yet</option><option>₦80,000 – ₦150,000</option><option>₦150,000 – ₦250,000</option><option>₦250,000+</option></select></div>
-      <div class="field"><label for="message">Project Details *</label><textarea id="message" name="message" required placeholder="Briefly describe what you want your website to do..."></textarea></div>
-      <button class="btn btn-orange" type="submit">Send Project Enquiry on WhatsApp ↗</button>
-    </form>
-  </div>
+<section class="final-cta">
+ <div class="container">
+  <h2>Ready for The Grand Experience?</h2>
+  <p>Whatever your next move, there's a grand solution waiting.</p>
+  <a href="https://wa.me/2348101333244?text=Hello%20CJ%20Grand%20Group%2C%20I%20would%20like%20to%20make%20an%20enquiry." class="btn" target="_blank" rel="noopener">CONNECT WITH OUR TEAM ↗</a>
+ </div>
 </section>
 </main>
 
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand"><a class="logo" href="#home">CodeFuxion<span class="logo-dot">.</span></a><p>Websites that help businesses look sharp, reach customers and grow. Built by Abel Chiaha in Abuja, Nigeria.</p></div>
-      <div><h4>Explore</h4><div class="footer-links"><a href="#home">Home</a><a href="#work">My Work</a><a href="#services">Services</a><a href="#pricing">Pricing</a></div></div>
-      <div><h4>Company</h4><div class="footer-links"><a href="#about">About Abel</a><a href="#process">How It Works</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div></div>
-      <div><h4>Get in touch</h4><div class="footer-links"><a href="https://wa.me/2347049365202" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:hello@codefuxion.com">Email</a><a href="https://github.com/codefuxion" target="_blank" rel="noopener">GitHub</a><a href="https://instagram.com/codefuxion" target="_blank" rel="noopener">Instagram</a></div></div>
-    </div>
-    <div class="footer-bottom"><span>© 2026 CodeFuxion — Abel Chiaha. All rights reserved.</span><div class="socials"><a href="https://github.com/codefuxion" target="_blank" rel="noopener">GITHUB</a><a href="https://instagram.com/codefuxion" target="_blank" rel="noopener">INSTAGRAM</a><a href="https://www.tiktok.com/@codefuxion" target="_blank" rel="noopener">TIKTOK</a></div></div>
+<footer id="contact">
+ <div class="container">
+  <div class="footer-grid">
+   <div class="footer-brand">
+    <a href="#home" class="brand">
+     <div class="brand-mark">CJ</div>
+     <div class="brand-name">CJ GRAND GROUP<small>THE GRAND EXPERIENCE</small></div>
+    </a>
+    <p>CJ Grand Solutions Limited. Bringing together digital exchange, premium properties, automobiles and merchandise under one grand vision.</p>
+    <p style="color:var(--gold);margin-top:14px">Lagos, Nigeria</p>
+   </div>
+   <div class="footer-col">
+    <h4>OUR SERVICES</h4>
+    <a href="#crypto">CJ Grand Exchange</a>
+    <a href="#real-estate">CJGrand Homes</a>
+    <a href="#autos">CJGrand Autos</a>
+    <a href="#services">Grand Merchandise</a>
+   </div>
+   <div class="footer-col">
+    <h4>QUICK LINKS</h4>
+    <a href="#services">Services</a>
+    <a href="#crypto">Crypto</a>
+    <a href="#real-estate">Real Estate</a>
+    <a href="#autos">Autos</a>
+    <a href="#team">Team</a>
+   </div>
+   <div class="footer-col">
+    <h4>GET IN TOUCH</h4>
+    <a href="https://wa.me/2348101333244" target="_blank" rel="noopener">WhatsApp: +234 810 133 3244</a>
+    <a href="tel:+2348101333244">Call: +234 810 133 3244</a>
+    <a href="https://instagram.com/cjgrand_group" target="_blank" rel="noopener">Instagram: @cjgrand_group</a>
+    <a href="https://cjgrandgroup.com" target="_blank" rel="noopener">cjgrandgroup.com</a>
+    <p>Lagos, Nigeria</p>
+   </div>
   </div>
+  <div class="footer-bottom">
+   <span>© 2026 CJ Grand Group. All Rights Reserved.</span>
+   <span>Designed with excellence · <strong>Preview by CodeFuxion</strong></span>
+  </div>
+ </div>
 </footer>
 
-<a class="whatsapp-float" href="https://wa.me/2347049365202?text=Hello%20Abel%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat with Abel on WhatsApp">
-<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C8.86 3 3.04 8.77 3.04 15.87c0 2.27.6 4.49 1.75 6.45L3 29l6.88-1.79a13.1 13.1 0 0 0 6.14 1.52h.01c7.15 0 12.97-5.78 12.97-12.88 0-3.44-1.35-6.67-3.8-9.1A12.9 12.9 0 0 0 16.02 3zm0 23.55h-.01c-1.88 0-3.72-.5-5.33-1.45l-.38-.22-4.08 1.06 1.09-3.96-.25-.4a10.67 10.67 0 0 1-1.64-5.71c0-5.88 4.79-10.66 10.68-10.66 2.85 0 5.53 1.11 7.55 3.12a10.58 10.58 0 0 1 3.13 7.54c0 5.88-4.79 10.68-10.76 10.68zm5.86-7.99c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.73.16-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.36-.5-2.59-1.59-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.22.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55l-.62-.01c-.22 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.11 1.32 3.33c.16.22 2.28 3.48 5.52 4.88.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.54.27-.76.27-1.41.19-1.54-.08-.13-.3-.21-.62-.37z"/></svg>
+<a class="whatsapp-float" href="https://wa.me/2348101333244?text=Hello%20CJ%20Grand%20Group%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with CJ Grand Group on WhatsApp">
+ <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C8.85 3 3.02 8.79 3.02 15.92c0 2.28.6 4.5 1.74 6.46L3 29l6.82-1.78a13.1 13.1 0 0 0 6.2 1.57h.01c7.16 0 13-5.8 13-12.93A12.8 12.8 0 0 0 25.2 6.7 12.94 12.94 0 0 0 16.02 3zm.01 23.6h-.01a10.9 10.9 0 0 1-5.55-1.51l-.4-.24-4.05 1.06 1.08-3.93-.26-.4a10.7 10.7 0 0 1-1.67-5.66c0-5.97 4.89-10.83 10.88-10.83a10.8 10.8 0 0 1 7.7 3.18 10.7 10.7 0 0 1 3.19 7.66c0 5.97-4.89 10.83-10.91 10.83zm5.98-8.1c-.33-.16-1.95-.96-2.25-1.07-.3-.11-.52-.16-.73.16-.22.32-.84 1.07-1.03 1.29-.19.22-.38.24-.7.08-.33-.16-1.38-.51-2.63-1.63-.97-.86-1.62-1.92-1.81-2.24-.19-.32-.02-.5.14-.66.14-.14.32-.38.49-.56.16-.19.22-.32.32-.54.11-.21.06-.4-.02-.56-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.55-.73-.56h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.68 0 1.59 1.16 3.12 1.32 3.33.16.22 2.28 3.46 5.52 4.85.77.33 1.37.52 1.84.67.77.24 1.47.2 2.03.12.62-.09 1.95-.8 2.22-1.56.27-.78.27-1.44.19-1.58-.08-.14-.3-.22-.62-.38z"/></svg>
 </a>
 
 <script>
-/* Update this one setting if your WhatsApp number changes: country code + number, no plus sign or spaces. */
-const WHATSAPP_NUMBER = "2347049365202";
-function whatsapp(message){
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
-  window.open(url,"_blank","noopener,noreferrer");
-}
-function orderProject(project){
-  whatsapp("Hello Abel, I saw your CodeFuxion portfolio and I want to order a website similar to: " + project + ". Please send me the details.");
-}
-function orderPlan(plan,price){
-  whatsapp("Hello Abel, I want to order the " + plan + " (" + price + ") website package. Please let me know the next steps.");
-}
-const menuToggle=document.getElementById("menuToggle");
-const navLinks=document.getElementById("navLinks");
-menuToggle.addEventListener("click",()=>{
-  const open=navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded",String(open));
-  menuToggle.textContent=open?"✕":"☰";
+/* MOBILE NAVIGATION */
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+ const isOpen = navLinks.classList.toggle('open');
+ menuToggle.setAttribute('aria-expanded', String(isOpen));
+ menuToggle.textContent = isOpen ? '✕' : '☰';
 });
-navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
-  navLinks.classList.remove("open");
-  menuToggle.setAttribute("aria-expanded","false");
-  menuToggle.textContent="☰";
-}));
-document.getElementById("contactForm").addEventListener("submit",function(e){
-  e.preventDefault();
-  const name=document.getElementById("name").value.trim();
-  const business=document.getElementById("business").value.trim()||"Not provided";
-  const service=document.getElementById("service").value;
-  const budget=document.getElementById("budget").value;
-  const details=document.getElementById("message").value.trim();
-  const msg="Hello Abel, I would like to discuss a website project.\n\nName: "+name+"\nBusiness: "+business+"\nService: "+service+"\nEstimated Budget: "+budget+"\nProject Details: "+details+"\n\nPlease get back to me. Thank you.";
-  whatsapp(msg);
+
+navLinks.querySelectorAll('a').forEach(link => {
+ link.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  menuToggle.setAttribute('aria-expanded','false');
+  menuToggle.textContent = '☰';
+ });
 });
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}});
-},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+/* CRYPTO CALCULATOR
+   IMPORTANT: These are editable SAMPLE rates, not live market quotes.
+   Confirm and update with your actual trading desk rates before publishing.
+   Gift card rate is a generic placeholder; actual card rates vary by type.
+*/
+const exchangeRates = {
+ USDT: 1550,
+ BTC: 150000000,
+ ETH: 5500000,
+ GIFT: 1000
+};
+
+const asset = document.getElementById('asset');
+const amount = document.getElementById('amount');
+const result = document.getElementById('result');
+const rateLabel = document.getElementById('rateLabel');
+const tradeBtn = document.getElementById('tradeBtn');
+
+const naira = value => new Intl.NumberFormat('en-NG', {
+ style:'currency',
+ currency:'NGN',
+ minimumFractionDigits:2,
+ maximumFractionDigits:2
+}).format(value);
+
+function calculate() {
+ const selected = asset.value;
+ const quantity = Number(amount.value);
+ const rate = exchangeRates[selected] || 0;
+ const total = quantity > 0 && Number.isFinite(quantity) ? quantity * rate : 0;
+ result.textContent = naira(total);
+ rateLabel.textContent = 'Illustrative rate: ' + naira(rate) + ' per unit (' + selected + ')';
+ return {selected, quantity, rate, total};
+}
+
+asset.addEventListener('change', calculate);
+amount.addEventListener('input', calculate);
+
+tradeBtn.addEventListener('click', () => {
+ const trade = calculate();
+
+ if (!Number.isFinite(trade.quantity) || trade.quantity <= 0) {
+  alert('Please enter a valid amount before proceeding.');
+  amount.focus();
+  return;
+ }
+
+ const message =
+  'Hello CJ Grand Exchange, I would like to make a trade enquiry.%0A%0A' +
+  'Asset: ' + encodeURIComponent(trade.selected) + '%0A' +
+  'Amount: ' + encodeURIComponent(trade.quantity) + '%0A' +
+  'Illustrative estimated value: ' + encodeURIComponent(naira(trade.total)) + '%0A%0A' +
+  'Please confirm your current buying rate and final payout.';
+
+ window.open('https://wa.me/2348101333244?text=' + message, '_blank', 'noopener,noreferrer');
+});
+
+calculate();
 </script>
 </body>
 </html>
